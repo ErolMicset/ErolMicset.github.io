@@ -541,7 +541,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div class="grid g3" style="margin-top:28px">
       <div class="card">
         <h3 style="margin:0 0 8px;font-size:17px">Containers hold tags</h3>
-        <p style="margin:0;color:var(--muted);font-size:15px">A <span translate="no" class="notranslate">Modbus</span> master, an <span translate="no" class="notranslate">S7</span> client, an <span translate="no" class="notranslate">OPC UA</span> client, an <span translate="no" class="notranslate">MQTT</span> client or a query is a <em>container</em>. Its tags are added from its own menu, and a compatibility rule keeps the wrong child out. The address map lives with the device that owns it.</p>
+        <p style="margin:0;color:var(--muted);font-size:15px">A <span translate="no" class="notranslate">Modbus</span> client, an <span translate="no" class="notranslate">S7</span> client, an <span translate="no" class="notranslate">OPC UA</span> client, an <span translate="no" class="notranslate">MQTT</span> client or a query is a <em>container</em>. Its tags are added from its own menu, and a compatibility rule keeps the wrong child out. The address map lives with the device that owns it.</p>
       </div>
       <div class="card">
         <h3 style="margin:0 0 8px;font-size:17px">One value model</h3>
@@ -1478,7 +1478,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       <div class="card">
         <h3 style="margin:0 0 10px;font-size:17px">Industrial</h3>
         <ul class="chips"><li><span translate="no" class="notranslate">Modbus RTU</span></li><li><span translate="no" class="notranslate">Modbus TCP</span></li><li><span translate="no" class="notranslate">Siemens S7</span></li><li><span translate="no" class="notranslate">OPC UA</span></li><li>Tag import sets</li></ul>
-        <p style="margin:14px 0 0;color:var(--muted);font-size:14.5px">Masters keep their own tag list; each tag is an address, a data type and a scan rule. Import sets generate the whole map from templates.</p>
+        <p style="margin:14px 0 0;color:var(--muted);font-size:14.5px">Clients keep their own tag list; each tag is an address, a data type and a scan rule. Import sets generate the whole map from templates.</p>
       </div>
       <div class="card">
         <h3 style="margin:0 0 10px;font-size:17px">Network</h3>
@@ -1531,7 +1531,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
 
     <div class="showcase" id="sc-connect">
       <h3>Real projects, one tab each</h3>
-      <p class="lede">Every picture is a project that runs: a <span translate="no" class="notranslate">Modbus</span> master, an <span translate="no" class="notranslate">OPC UA</span> client, a broker, a Bluetooth port, a board. Pick one; click the picture for its real size.</p>
+      <p class="lede">Every picture is a project that runs: a <span translate="no" class="notranslate">Modbus</span> client, an <span translate="no" class="notranslate">OPC UA</span> client, a broker, a Bluetooth port, a board. Pick one; click the picture for its real size.</p>
       <ul class="sc-tabs" role="tablist" aria-label="Pick a project">
         <li><button type="button" role="tab" data-for="sc-connect-modbus-serial" aria-selected="false"><span translate="no" class="notranslate">Modbus</span> serial</button></li>
         <li><button type="button" role="tab" data-for="sc-connect-modbus-tcp-udp" aria-selected="false"><span translate="no" class="notranslate">Modbus</span> network</button></li>
@@ -1545,12 +1545,12 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       </ul>
       <div class="sc-body">
         <figure class="panel" id="sc-connect-modbus-serial">
-          <div class="stage"><img src="images/drs/modbus-serial.png" alt="ModBus ASCII over a serial line. A ModBus master with two tags, each tied to an edit. The master talks over a serial port, so the panel reads and writes the registers directly." width="889" height="662" loading="lazy"></div>
-          <figcaption><b><span translate="no" class="notranslate">ModBus</span> ASCII over a serial line</b><span>A <span translate="no" class="notranslate">ModBus</span> master with two tags, each tied to an edit. The master talks over a serial port, so the panel reads and writes the registers directly.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <div class="stage"><img src="images/drs/modbus-serial.png" alt="ModBus ASCII over a serial line. A ModBus client with two tags, each tied to an edit. The client talks over a serial port, so the panel reads and writes the registers directly." width="889" height="662" loading="lazy"></div>
+          <figcaption><b><span translate="no" class="notranslate">ModBus</span> ASCII over a serial line</b><span>A <span translate="no" class="notranslate">ModBus</span> client with two tags, each tied to an edit. The client talks over a serial port, so the panel reads and writes the registers directly.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-connect-modbus-tcp-udp">
-          <div class="stage"><img src="images/drs/modbus-tcp-udp.png" alt="ModBus over the network. The same master and tags as the serial project; the line is a network connection instead of a serial port. Swap the port component and the panel stays the same." width="889" height="662" loading="lazy"></div>
-          <figcaption><b><span translate="no" class="notranslate">ModBus</span> over the network</b><span>The same master and tags as the serial project; the line is a network connection instead of a serial port. Swap the port component and the panel stays the same.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <div class="stage"><img src="images/drs/modbus-tcp-udp.png" alt="ModBus over the network. The same client and tags as the serial project; the line is a network connection instead of a serial port. Swap the port component and the panel stays the same." width="889" height="662" loading="lazy"></div>
+          <figcaption><b><span translate="no" class="notranslate">ModBus</span> over the network</b><span>The same client and tags as the serial project; the line is a network connection instead of a serial port. Swap the port component and the panel stays the same.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-connect-opc-ua">
           <div class="stage"><img src="images/drs/opc-ua.png" alt="An OPC UA client with every basic type. Boolean, integers of every size, Single, Double, Currency, DateTime, String and a counter are read from an OPC UA server, each into its own edit." width="1023" height="661" loading="lazy"></div>
