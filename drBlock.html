@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>drBlock &middot; ESP32 panels and IO with blocks &middot; Digital Rebel Studio</title>
+<link rel="canonical" href="https://erolmicset.github.io/drBlock.html">
+<meta name="description" content="drBlock: make your own ESP32 touch panel or IO device. Draw the screens, write the logic with blocks, try it on the PC, build and flash.">
+<meta property="og:title" content="drBlock &middot; Digital Rebel Studio">
+<meta property="og:description" content="drBlock: make your own ESP32 touch panel or IO device. Draw the screens, write the logic with blocks, try it on the PC, build and flash.">
+<meta property="og:image" content="https://erolmicset.github.io/images/drblock/modbus-panel.png">
+<meta name="theme-color" content="#0f1626">
+<link rel="icon" type="image/png" href="images/drs-favicon.png">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-alt:#f4f7fc; --card:#ffffff; --panel:#f8fafc;
+  --text:#0d1424; --muted:#57617a; --faint:#8a93a8;
+  --line:#e2e8f2;
+  --accent:#2563eb; --amber:#d98613; --accent-ink:#ffffff; --ok:#16a34a;
+  --shadow:0 1px 2px rgba(13,20,36,.05),0 10px 28px rgba(13,20,36,.07);
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0a1020; --bg-alt:#0d1428; --card:#121b33; --panel:#0e1730;
+    --text:#e9edf6; --muted:#9aa5bd; --faint:#6e7891;
+    --line:#1f2b4a;
+    --accent:#5b8cff; --amber:#e8a33d; --accent-ink:#06101f; --ok:#34d399;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{letter-spacing:-.02em}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 84%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:66px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--text);white-space:nowrap}
+.brand:hover{text-decoration:none}
+.logo{width:38px;height:38px;object-fit:contain}
+.nav nav{display:flex;gap:15px;align-items:center}
+.nav nav a{color:var(--muted);font-size:15px;white-space:nowrap}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--text);text-decoration:none}
+.btn{display:inline-block;padding:12px 22px;border-radius:11px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn:hover{text-decoration:none}
+.btn.primary{background:linear-gradient(180deg,#f0b357,#d98613);color:#1d1408;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 6px 18px rgba(217,134,19,.28);transition:transform .2s,filter .2s}
+.btn.primary:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn.ghost{border-color:var(--line);color:var(--text);background:var(--card)}
+.btn.ghost:hover{border-color:var(--amber)}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--amber);margin:0 0 10px}
+.head{padding:64px 0 36px;background:radial-gradient(1100px 380px at 50% -90px,color-mix(in srgb,var(--amber) 16%,transparent),transparent)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:0 0 14px}
+h2{font-size:clamp(24px,3vw,32px);margin:0 0 12px}
+.sub{color:var(--muted);max-width:740px;margin:0;font-size:17px}
+section{padding:46px 0}
+section.alt{background:var(--bg-alt);border-block:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+
+/* recommended */
+.rec{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+  border-color:color-mix(in srgb,var(--amber) 50%,var(--line));
+  background:linear-gradient(180deg,color-mix(in srgb,var(--amber) 8%,var(--card)),var(--card))}
+.rec .ico{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;
+  background:linear-gradient(180deg,#f0b357,#d98613);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 24px rgba(217,134,19,.3)}
+.rec .ico svg{width:42px;height:42px}
+.rec h2{margin:0 0 4px;font-size:24px}
+.rec p{margin:0;color:var(--muted)}
+.rec .meta{font:600 12.5px var(--mono);color:var(--faint);margin-top:8px}
+@media(max-width:800px){.rec{grid-template-columns:1fr;text-align:center}.rec .ico{margin:0 auto}}
+
+/* package table */
+.pk{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:22px}
+.pk .card{padding:20px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .2s}
+.pk .card:hover{transform:translateY(-3px);border-color:var(--amber)}
+.pk .card.me{border-color:var(--amber);box-shadow:0 0 0 2px color-mix(in srgb,var(--amber) 35%,transparent),var(--shadow)}
+.pk h3{margin:0 0 2px;font-size:18px}
+.pk .os{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber)}
+.pk ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.pk li{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+.pk li b{color:var(--text);font-weight:600}
+.pk li code,.path{font:12.5px var(--mono);color:var(--faint)}
+.sz{font:600 12.5px var(--mono);white-space:nowrap}
+
+/* hash */
+.hash{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.hash code{flex:1 1 360px;min-width:0;overflow-wrap:anywhere;font:13px/1.5 var(--mono);background:var(--panel);
+  border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.pre{background:#070d1f;color:#d7e0ff;border-radius:12px;padding:14px 16px;border:1px solid #1c2748;
+  font:13px/1.7 var(--mono);overflow-x:auto;white-space:pre;margin:8px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.tabs button{font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:7px 15px;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--text)}
+.tabs button[aria-pressed="true"]{background:linear-gradient(180deg,#f0b357,#d98613);border-color:#c47a10;color:#1d1408}
+
+/* flow */
+.plate{background:#f7f9fc;border:1px solid #e0e7f1;border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.plate svg{display:block;width:100%;height:auto;max-width:980px;margin:0 auto}
+.plate .pcap{font-size:12.5px;color:#7a869c;margin:8px 4px 0;font-weight:600}
+.step rect{filter:drop-shadow(0 3px 5px rgba(20,32,60,.22))}
+.js .step{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease;transition-delay:var(--d)}
+.js .plate.go .step{opacity:1;transform:none}
+.js .plate .arrow{stroke-dasharray:1;stroke-dashoffset:1}
+.js .plate.go .arrow{animation:draw .7s ease-out forwards;animation-delay:var(--d)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.notes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.notes p{margin:0;color:var(--muted);font-size:15px}
+.notes h3{margin:0 0 6px;font-size:17px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.badge{display:inline-block;font:700 12px var(--mono);letter-spacing:.5px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:color-mix(in srgb,var(--accent) 9%,transparent);padding:4px 11px;border-radius:999px;margin-bottom:16px}
+.rec .ico{background:linear-gradient(180deg,#7fa6ee,#2563eb)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 24px rgba(37,99,235,.3)!important}
+.rec{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))!important;background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 7%,var(--card)),var(--card))!important}
+.rec .ico svg{stroke:#fff}
+.shotgrid{display:grid;gap:22px;grid-template-columns:1fr;margin-top:22px}
+.shotfig{padding:16px;margin:0}
+.shotfig .frame{background:radial-gradient(700px 240px at 50% -40px,#eef2f9,#e1e8f3);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;place-items:center;cursor:zoom-in;overflow:hidden}
+.shotfig img{width:auto;max-width:100%;height:auto;border-radius:8px;border:1px solid #d6deec;box-shadow:0 14px 34px rgba(20,32,60,.22),0 2px 6px rgba(20,32,60,.15);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.shotfig .frame:hover img{transform:scale(1.015)}
+.shotfig figcaption{margin-top:12px;display:grid;gap:3px}
+.shotfig figcaption b{font-size:16.5px}
+.shotfig figcaption span{color:var(--muted);font-size:14.5px}
+.vid{padding:12px;max-width:960px;margin:22px 0 0}
+.vplay{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:12px;overflow:hidden;background:#10151c;cursor:pointer}
+.vplay img{width:100%;height:100%;object-fit:contain;display:block}
+.vplay .pl{position:absolute;inset:0;display:grid;place-items:center;background:rgba(8,12,20,.28);transition:background .2s}
+.vplay .pl svg{width:84px;height:84px;padding:22px 18px 22px 26px;border-radius:50%;background:var(--accent);fill:var(--accent-ink);box-shadow:0 8px 28px rgba(0,0,0,.4);transition:transform .25s}
+.vplay:hover .pl{background:rgba(8,12,20,.12)}
+.vplay:hover .pl svg{transform:scale(1.08)}
+.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}
+dialog.zoom{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
+.zb{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;padding:54px 40px 16px}
+.zb .view{flex:1 1 auto;min-height:0;width:100%;overflow:auto;display:grid;place-items:center}
+.zb img{width:auto;height:auto;max-width:100%;max-height:calc(100vh - 150px);border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.65);animation:zin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zin{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.zb .cap{color:#d8deea;margin-top:12px;font-size:15px;text-align:center;max-width:860px}
+.zb .cap b{display:block;color:#fff;font-size:17px}
+.zb button{font:inherit;cursor:pointer;border:1px solid rgba(255,255,255,.18);background:rgba(20,28,48,.82);color:#fff;min-width:44px;height:44px;border-radius:999px;font-size:20px;position:absolute}
+.zb button:hover{background:rgba(217,134,19,.92)}
+.zb .close{top:10px;right:14px}.zb .prev{left:10px;top:50%}.zb .next{right:10px;top:50%}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img class="logo" src="images/drs-logo.png" alt="" width="38" height="38"> Digital Rebel Studio</a>
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="DRS.html">DRS</a>
+      <a href="drBlock.html" aria-current="page">drBlock</a>
+      <a href="drQEmu.html">drQEmu</a>
+      <a href="PLC.html">PLC</a>
+      <a href="Kantar.html">Kantar</a>
+      <a href="#contact">Contact</a>
+      <a href="DRSDownload.html">Download</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section>
+    <div class="wrap">
+      <h1>Your own <span translate="no" class="notranslate">ESP32</span> panel, without writing C</h1>
+      <p>Pick a board, draw the screen with the mouse and tell it in blocks what to do: when Start is pressed, switch this pin on. Try it on your PC. When it behaves as you want, <span translate="no" class="notranslate">drBlock</span> turns it into a program and writes it to the board.</p>
+    </div>
+  </section>
+  <section id="download">
+    <div class="wrap">
+      <h2>Download <span translate="no" class="notranslate">drBlock</span> 0.0.3 (beta)</h2>
+      <p class="sub">One zip for <span translate="no" class="notranslate">Windows</span>, 319 MB: the program, its help pages and the example projects. Unpack it and start <span translate="no" class="notranslate">drblock-ide.exe</span>.</p>
+      <p><a class="btn primary" href="https://github.com/ErolMicset/ErolMicset.github.io/releases/download/drblock-v0.0.3/drBlock-v0.0.3-2026-12-14.zip">Download for Windows</a></p>
+    </div>
+  </section>
+  <section class="alt">
+    <div class="wrap">
+      <h2>What you can build</h2>
+      <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+        <div class="card reveal" style="padding:20px"><h3>Industrial panel</h3><p>A PLC or SCADA reads and writes it over Modbus RTU or TCP.</p></div>
+        <div class="card reveal" style="padding:20px"><h3>Text-line panel</h3><p>Your own controller sends plain text lines and the screen shows them.</p></div>
+        <div class="card reveal" style="padding:20px"><h3>Remote Modbus IO</h3><p>A box without a screen whose inputs and outputs a master reads and switches.</p></div>
+        <div class="card reveal" style="padding:20px"><h3>IO with a web page</h3><p>The states are seen and the outputs switched from a phone browser.</p></div>
+        <div class="card reveal" style="padding:20px"><h3>Panel and IO in one</h3><p>Touch screen, inputs and outputs on the same board.</p></div>
+        <div class="card reveal" style="padding:20px"><h3>Printer jobs</h3><p>Lists with totals on a receipt printer.</p></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2>What it looks like</h2>
+      <div class="shotgrid">
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/modbus-panel.png" alt="The designer. A panel that a PLC reads over Modbus: the screen is drawn with the mouse, the components are in the tree and the properties below it." loading="lazy"></div>
+        <figcaption><b>The designer</b><span>A panel that a PLC reads over Modbus: the screen is drawn with the mouse, the components are in the tree and the properties below it.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/block.png" alt="A block while it runs. The rows that ran are marked green and show their results." loading="lazy"></div>
+        <figcaption><b>A block while it runs</b><span>The rows that ran are marked green and show their results.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/simulation.png" alt="Run on the PC. Lists, menus, a calendar, a slider and a gauge react before the board is there." loading="lazy"></div>
+        <figcaption><b>Run on the PC</b><span>Lists, menus, a calendar, a slider and a gauge react before the board is there.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/weighing-hmi.png" alt="A machine panel. Operator settings of a weighing and dosing machine." loading="lazy"></div>
+        <figcaption><b>A machine panel</b><span>Operator settings of a weighing and dosing machine.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/text-panel.png" alt="A panel written by text lines. Another controller sends State.V=Running and the screen shows it." loading="lazy"></div>
+        <figcaption><b>A panel written by text lines</b><span>Another controller sends State.V=Running and the screen shows it.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/data.png" alt="Screen components. Table, menu, tab view, message box, chart and more." loading="lazy"></div>
+        <figcaption><b>Screen components</b><span>Table, menu, tab view, message box, chart and more.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/containers.png" alt="Containers. Panels with borders and gradients to lay out a screen." loading="lazy"></div>
+        <figcaption><b>Containers</b><span>Panels with borders and gradients to lay out a screen.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drblock/theme-gold.png" alt="Themes. One theme changes the look of every component." loading="lazy"></div>
+        <figcaption><b>Themes</b><span>One theme changes the look of every component.</span></figcaption>
+      </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> <span translate="no" class="notranslate">Digital Rebel Studio</span> (<span translate="no" class="notranslate">DRS</span>). A <span translate="no" class="notranslate">Microset</span> project.</span>
+    <span><a href="index.html">Home</a> · <a href="DRSDownload.html"><span translate="no" class="notranslate">DRS</span> download</a></span>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.reveal').forEach(function(e){e.classList.remove('reveal')});
+</script>
+</body>
+</html>

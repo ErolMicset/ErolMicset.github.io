@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>drQEmu · ESP32 family emulator · Digital Rebel Studio</title>
 <link rel="canonical" href="https://erolmicset.github.io/drQEmu.html">
-<meta name="description" content="drQEmu runs a compiled program of eight ESP32 chips (ESP32, S2, S3, C3, C5, C6, H2, P4) on your PC, with pins, buses and 82 chip models you can see and drive from a browser. For Windows.">
+<meta name="description" content="drQEmu runs a compiled program of eight ESP32 chips (ESP32, S2, S3, C3, C5, C6, H2, P4) on your PC, with pins, buses and 82 chip models you can see and drive in one window. For Windows.">
 <meta property="og:site_name" content="Digital Rebel Studio">
 <meta property="og:type" content="website">
 <meta property="og:title" content="drQEmu · ESP32 family emulator · Digital Rebel Studio">
-<meta property="og:description" content="drQEmu runs a compiled program of eight ESP32 chips on your PC, with pins, buses and 82 chip models you can see and drive from a browser.">
+<meta property="og:description" content="drQEmu runs a compiled program of eight ESP32 chips on your PC, with pins, buses and 82 chip models you can see and drive in one window.">
 <meta property="og:url" content="https://erolmicset.github.io/drQEmu.html">
 <meta property="og:image" content="https://erolmicset.github.io/images/drqemu/bus-monitor.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="drQEmu · ESP32 family emulator · Digital Rebel Studio">
-<meta name="twitter:description" content="drQEmu runs a compiled program of eight ESP32 chips on your PC, with pins, buses and 82 chip models you can see and drive from a browser.">
+<meta name="twitter:description" content="drQEmu runs a compiled program of eight ESP32 chips on your PC, with pins, buses and 82 chip models you can see and drive in one window.">
 <meta name="twitter:image" content="https://erolmicset.github.io/images/drqemu/bus-monitor.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"drQEmu","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, Linux","description":"An emulator of eight ESP32 chips that runs a compiled program on a PC, with pins, buses and 82 chip models you can drive from a browser.","url":"https://erolmicset.github.io/drQEmu.html","image":"https://erolmicset.github.io/images/drqemu/bus-monitor.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Digital Rebel Studio","url":"https://erolmicset.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"drQEmu","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, Linux","description":"An emulator of eight ESP32 chips that runs a compiled program on a PC, with pins, buses and 82 chip models you can drive in one window.","url":"https://erolmicset.github.io/drQEmu.html","image":"https://erolmicset.github.io/images/drqemu/bus-monitor.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Digital Rebel Studio","url":"https://erolmicset.github.io/"}}</script>
 <meta name="theme-color" content="#0f1626">
 <link rel="icon" type="image/png" href="images/drs-favicon.png">
 <script>document.documentElement.classList.add('js')</script>
@@ -169,6 +169,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <nav aria-label="Primary">
       <a href="index.html">Home</a>
       <a href="DRS.html">DRS</a>
+      <a href="drBlock.html">drBlock</a>
       <a href="drQEmu.html" aria-current="page">drQEmu</a>
       <a href="PLC.html">PLC</a>
       <a href="Kantar.html">Kantar</a>
@@ -183,7 +184,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <span class="badge" translate="no">drQEmu · beta</span>
       <h1>The <span translate="no" class="notranslate">ESP32</span> family on your screen</h1>
-      <p class="sub"><span translate="no" class="notranslate">drQEmu</span> runs the program you compiled for an <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">ESP32-S2</span>, <span translate="no" class="notranslate">S3</span>, <span translate="no" class="notranslate">C3</span>, <span translate="no" class="notranslate">C5</span>, <span translate="no" class="notranslate">C6</span>, <span translate="no" class="notranslate">H2</span> or <span translate="no" class="notranslate">P4</span> on your PC. The chip is read from the image: one program file, any of the eight. The pins, the <span translate="no" class="notranslate">I2C</span> and <span translate="no" class="notranslate">SPI</span> buses and the chips on them are drawn in a browser page: press a button, turn a knob, see the display. It is a separate program from <span translate="no" class="notranslate">DRS</span>, with its own download.</p>
+      <p class="sub"><span translate="no" class="notranslate">drQEmu</span> runs the program you compiled for an <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">ESP32-S2</span>, <span translate="no" class="notranslate">S3</span>, <span translate="no" class="notranslate">C3</span>, <span translate="no" class="notranslate">C5</span>, <span translate="no" class="notranslate">C6</span>, <span translate="no" class="notranslate">H2</span> or <span translate="no" class="notranslate">P4</span> on your PC. The chip is read from the image: one program file, any of the eight. The pins, the <span translate="no" class="notranslate">I2C</span> and <span translate="no" class="notranslate">SPI</span> buses and the chips on them are drawn in its window: press a button, turn a knob, see the display. It is a separate program from <span translate="no" class="notranslate">DRS</span>, with its own download.</p>
       <p class="sub"><strong>This is a beta release.</strong> <span translate="no" class="notranslate">drQEmu</span> is still being tested, so something may not work as you expect and behaviour may change in later versions. If you find a problem, <a href="#contact">tell us</a>.</p>
     </div>
   </div>
@@ -210,7 +211,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="sub">The project, the Lab, an <span translate="no" class="notranslate">LVGL</span> screen with touch, the Wiring view and the Interface windows. Subtitles: English, Turkish, Bulgarian, German and Spanish; pick the language with the <b>CC</b> button.</p>
       <div class="card vid reveal">
         <button class="vplay" id="vplay" type="button" data-id="aPHAEq5NqoY" aria-label="Play the drQEmu video">
-          <img src="images/drqemu/lvgl-interface.png" alt="drQEmu: an LVGL screen on an ILI9341 display, next to the serial monitor" loading="lazy">
+          <img src="images/drqemu/native-interface.png" alt="drQEmu: the Interface tab with the serial monitor" loading="lazy">
           <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         </button>
       </div>
@@ -264,68 +265,24 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="sub">Real screens of <span translate="no" class="notranslate">drQEmu</span> while a compiled program runs, at their real size. Click a picture to look at every pixel.</p>
       <div class="shotgrid" id="shots">
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/lvgl-interface.png" alt="A touch screen drawn by LVGL. A program that uses the LVGL library draws its screen on an ILI9341 display, 240 x 320. In the Interface tab the screen sits next to the serial monitor, where the program reports its frames." width="1100" height="949" loading="lazy"></div>
-        <figcaption><b>A touch screen drawn by LVGL</b><span>A program that uses the <span translate="no" class="notranslate">LVGL</span> library draws its screen on an <span translate="no" class="notranslate">ILI9341</span> display, 240 x 320. In the Interface tab the screen sits next to the serial monitor, where the program reports its frames.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/native-interface.png" alt="Interface. Floating panels. The serial monitor shows what the board writes and reads side by side, with a splitter between them." loading="lazy"></div>
+        <figcaption><b>Interface</b><span>Floating panels. The serial monitor shows what the board writes and reads side by side, with a splitter between them.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/lvgl-lab.png" alt="The chips of the program. The Lab tab keeps a card for every chip the program talks to. The LVGL screen is shown live, with the controller, the size and the number of pixels the program has written." width="1100" height="837" loading="lazy"></div>
-        <figcaption><b>The chips of the program</b><span>The Lab tab keeps a card for every chip the program talks to. The <span translate="no" class="notranslate">LVGL</span> screen is shown live, with the controller, the size and the number of pixels the program has written.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/native-board.png" alt="Board. The loaded image, the chip, its partitions and the TCP ports of the emulated board." loading="lazy"></div>
+        <figcaption><b>Board</b><span>The loaded image, the chip, its partitions and the TCP ports of the emulated board.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/board.png" alt="The board and the program. The Board tab starts, stops and resets the board and shows what the image holds: the chip, the flash, the partitions, the build and the ESP-IDF version." width="1100" height="1032" loading="lazy"></div>
-        <figcaption><b>The board and the program</b><span>The Board tab starts, stops and resets the board and shows what the image holds: the chip, the flash, the partitions, the build and the <span translate="no" class="notranslate">ESP-IDF</span> version.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/native-wiring.png" alt="Wiring. The chip and its devices; every pin has the color of the chip pin it is connected to." loading="lazy"></div>
+        <figcaption><b>Wiring</b><span>The chip and its devices; every pin has the color of the chip pin it is connected to.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/lcd1602.png" alt="A text display on the I2C bus. A 16 x 2 HD44780 display on an I2C backpack. The program writes two lines and a custom character; the card shows the screen as it would look, with its mode, display and backlight state." width="1109" height="470" loading="lazy"></div>
-        <figcaption><b>A text display on the I2C bus</b><span>A 16 x 2 HD44780 display on an I2C backpack. The program writes two lines and a custom character; the card shows the screen as it would look, with its mode, display and backlight state.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/native-lab.png" alt="Lab. The cards the program uses, here the EEPROM of the board." loading="lazy"></div>
+        <figcaption><b>Lab</b><span>The cards the program uses, here the EEPROM of the board.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/keypad-lcd.png" alt="A keypad and a parallel display. A 4 x 3 matrix keypad on seven pins and an HD44780 display on six pins. Click a key and the program sees it pressed; the display shows the text the program writes." width="1109" height="786" loading="lazy"></div>
-        <figcaption><b>A keypad and a parallel display</b><span>A 4 x 3 matrix keypad on seven pins and an HD44780 display on six pins. Click a key and the program sees it pressed; the display shows the text the program writes.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/dht-ds18b20.png" alt="Temperature and humidity sensors. A DHT22, a DS18B20 and a DHT11 on one pin each. The sliders set the values the program reads, and the chips answer with the timing the real ones use." width="1109" height="800" loading="lazy"></div>
-        <figcaption><b>Temperature and humidity sensors</b><span>A DHT22, a DS18B20 and a DHT11 on one pin each. The sliders set the values the program reads, and the chips answer with the timing the real ones use.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/max7219.png" alt="An LED matrix driver on SPI. Two chained MAX7219 chips with their intensity and the dots the program switched on." width="1079" height="252" loading="lazy"></div>
-        <figcaption><b>An LED matrix driver on SPI</b><span>Two chained MAX7219 chips with their intensity and the dots the program switched on.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/scope-pwm.png" alt="A scope for pins and PWM. Add a pin and its level changes are drawn against time. A PWM pin also shows its duty: here GPIO4 changes from 25 % to 75 % while GPIO5 stays at 50 %." width="1109" height="549" loading="lazy"></div>
-        <figcaption><b>A scope for pins and PWM</b><span>Add a pin and its level changes are drawn against time. A PWM pin also shows its duty: here GPIO4 changes from 25 % to 75 % while GPIO5 stays at 50 %.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/outputs-pwm.png" alt="Outputs, with frequency and duty. Every pin the program drives shows up by itself: its level, and for a PWM pin its frequency and duty." width="1124" height="242" loading="lazy"></div>
-        <figcaption><b>Outputs, with frequency and duty</b><span>Every pin the program drives shows up by itself: its level, and for a PWM pin its frequency and duty.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/clock-pcf8583.png" alt="A clock chip and the bytes it holds. The PCF8583 real-time clock: a clock face, the date, and all 256 bytes of its memory with the registers the program touched marked." width="1079" height="709" loading="lazy"></div>
-        <figcaption><b>A clock chip and the bytes it holds</b><span>The PCF8583 real-time clock: a clock face, the date, and all 256 bytes of its memory with the registers the program touched marked.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/clock-pcf8563.png" alt="A running real-time clock. The PCF8563 counts seconds by itself; its alarm and flags are decoded below the clock face." width="1094" height="274" loading="lazy"></div>
-        <figcaption><b>A running real-time clock</b><span>The PCF8563 counts seconds by itself; its alarm and flags are decoded below the clock face.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/clock-ds1307.png" alt="A clock the program has stopped. The DS1307 shows that it is halted until the program clears the halt bit, like the real chip." width="1094" height="274" loading="lazy"></div>
-        <figcaption><b>A clock the program has stopped</b><span>The DS1307 shows that it is halted until the program clears the halt bit, like the real chip.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/mpu6050.png" alt="A motion sensor you can tilt. The MPU6050: sliders for acceleration and rotation on every axis and for the temperature; the ranges the program chose are shown above them." width="1094" height="347" loading="lazy"></div>
-        <figcaption><b>A motion sensor you can tilt</b><span>The MPU6050: sliders for acceleration and rotation on every axis and for the temperature; the ranges the program chose are shown above them.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/bmp280.png" alt="Pressure and temperature. The BMP280: two sliders set what the program measures, and the registers the program wrote are shown." width="1094" height="208" loading="lazy"></div>
-        <figcaption><b>Pressure and temperature</b><span>The BMP280: two sliders set what the program measures, and the registers the program wrote are shown.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/mcp23017.png" alt="A port expander as lamps and switches. The MCP23017: every pin is a lamp when the program drives it and a switch when the program reads it." width="1094" height="601" loading="lazy"></div>
-        <figcaption><b>A port expander as lamps and switches</b><span>The MCP23017: every pin is a lamp when the program drives it and a switch when the program reads it.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/bus-monitor.png" alt="The bus monitor. Every I2C and SPI transaction on one line with a time stamp: the bytes the board sent and what the chip answered." width="1124" height="371" loading="lazy"></div>
-        <figcaption><b>The bus monitor</b><span>Every I2C and SPI transaction on one line with a time stamp: the bytes the board sent and what the chip answered.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/native-flasher.png" alt="Flasher. Writes the same image to real boards on the serial ports." loading="lazy"></div>
+        <figcaption><b>Flasher</b><span>Writes the same image to real boards on the serial ports.</span></figcaption>
       </figure>
       </div>
     </div>
@@ -344,10 +301,10 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <p class="eyebrow">Use</p>
       <h2>From a sketch to a running board</h2>
-      <div class="plate reveal" id="flow"><p class="pcap" id="flowCap">Compile the sketch, start <span translate="no" class="notranslate">drQEmu</span>, load the image, watch and drive the board in the browser.</p></div>
+      <div class="plate reveal" id="flow"><p class="pcap" id="flowCap">Compile the sketch, start <span translate="no" class="notranslate">drQEmu</span>, load the image, watch and drive the board in its window.</p></div>
       <div class="notes" style="margin-top:22px">
         <div class="card reveal"><h3>The image</h3><p>Compile your sketch the way you always do and keep the merged image (the <span translate="no" class="notranslate">.merged.bin</span> file). That file is what <span translate="no" class="notranslate">drQEmu</span> runs: the same bytes you would write to a board.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">Windows</span> and <span translate="no" class="notranslate">Linux</span></h3><p>Start <span translate="no" class="notranslate">drQEmu32.exe</span> on <span translate="no" class="notranslate">Windows</span>, or <span translate="no" class="notranslate">drQEmu32</span> on <span translate="no" class="notranslate">Linux</span>. The page opens in your browser; its <b>Help</b> link opens the help page, built into the program, which explains every part of it.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">Windows</span> and <span translate="no" class="notranslate">Linux</span></h3><p>Start <span translate="no" class="notranslate">drQEmu32.exe</span> on <span translate="no" class="notranslate">Windows</span>, or <span translate="no" class="notranslate">drQEmu32</span> on <span translate="no" class="notranslate">Linux</span>. It opens its own window; no browser is needed. The <b>Help</b> button opens the help page, built into the program, which explains every part of it.</p></div>
         <div class="card reveal"><h3>Real boards</h3><p><span translate="no" class="notranslate">drFlasher</span> writes an image to many <span translate="no" class="notranslate">ESP32</span> boards at once over their serial ports and checks every board afterwards. It knows the <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">S2</span>, <span translate="no" class="notranslate">S3</span>, <span translate="no" class="notranslate">C3</span>, <span translate="no" class="notranslate">C5</span>, <span translate="no" class="notranslate">C6</span>, <span translate="no" class="notranslate">H2</span> and <span translate="no" class="notranslate">P4</span> and has its own <b>Help</b> page. It is a separate file: you do not need it to use the emulator.</p></div>
       </div>
     </div>
@@ -460,7 +417,7 @@ var RELEASE = {
     var NS = 'http://www.w3.org/2000/svg', w = 168, h = 62, gap = 44, pad = 12, W = pad * 2 + STEPS.length * w + (STEPS.length - 1) * gap, H = h + pad * 2 + 6;
     var svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('role', 'img');
-    svg.setAttribute('aria-label', 'Steps: compile the sketch, keep the merged image, start drQEmu, load the image, watch and drive the board in the browser.');
+    svg.setAttribute('aria-label', 'Steps: compile the sketch, keep the merged image, start drQEmu, load the image, watch and drive the board in its window.');
     function el(n, a, p) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
     function mk(t, s) { if (/drQEmu|\.merged\.bin/.test(s)) { t.setAttribute('translate', 'no'); t.setAttribute('class', 'notranslate'); } return t; }
     STEPS.forEach(function (s, i) {

@@ -337,7 +337,7 @@ var RELEASE = {
       if (/^\s*(#|$)/.test(ln)) return;
       var p = ln.split(' - ').map(function (s) { return s.trim(); });
       if (p.length < 3) return;
-      if (/drqemu/i.test(p[1])) return;
+      if (/drqemu|drblock/i.test(p[1])) return;
       var v = p[0], isTools = /tools/i.test(p[1]);
       if (!best || cmp(v, best.v) > 0) best = { v: v, app: null, tools: null };
       if (v === best.v) best[isTools ? 'tools' : 'app'] = { file: p[1], url: p.slice(2).join(' - ') };
