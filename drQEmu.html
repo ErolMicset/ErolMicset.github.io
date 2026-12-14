@@ -211,7 +211,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="sub">The project, the Lab, an <span translate="no" class="notranslate">LVGL</span> screen with touch, the Wiring view and the Interface windows. Subtitles: English, Turkish, Bulgarian, German and Spanish; pick the language with the <b>CC</b> button.</p>
       <div class="card vid reveal">
         <button class="vplay" id="vplay" type="button" data-id="aPHAEq5NqoY" aria-label="Play the drQEmu video">
-          <img src="images/drqemu/native-interface.png" alt="drQEmu: the Interface tab with the serial monitor" loading="lazy">
+          <img src="images/drqemu/dev-tft.png" alt="drQEmu: an LVGL screen in the Devices panel" loading="lazy">
           <span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         </button>
       </div>
@@ -265,24 +265,40 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="sub">Real screens of <span translate="no" class="notranslate">drQEmu</span> while a compiled program runs, at their real size. Click a picture to look at every pixel.</p>
       <div class="shotgrid" id="shots">
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/native-interface.png" alt="Interface. Floating panels. The serial monitor shows what the board writes and reads side by side, with a splitter between them." loading="lazy"></div>
-        <figcaption><b>Interface</b><span>Floating panels. The serial monitor shows what the board writes and reads side by side, with a splitter between them.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/dev-tft.png" alt="Display and touch. An LVGL program on an ILI9341 screen, with its XPT2046 touch controller." loading="lazy"></div>
+        <figcaption><b>Display and touch</b><span>An LVGL program on an ILI9341 screen, with its XPT2046 touch controller.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/native-board.png" alt="Board. The loaded image, the chip, its partitions and the TCP ports of the emulated board." loading="lazy"></div>
-        <figcaption><b>Board</b><span>The loaded image, the chip, its partitions and the TCP ports of the emulated board.</span></figcaption>
+        <div class="frame"><img src="images/drqemu/dev-serial-dump.png" alt="Serial dump. The serial port byte by byte: the hex value above each character, what the board writes and reads side by side." loading="lazy"></div>
+        <figcaption><b>Serial dump</b><span>The serial port byte by byte: the hex value above each character, what the board writes and reads side by side.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-scope-gpio.png" alt="Scope and GPIO. The logic analyzer on two PWM pins, and the outputs and inputs of the board." loading="lazy"></div>
+        <figcaption><b>Scope and GPIO</b><span>The logic analyzer on two PWM pins, and the outputs and inputs of the board.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-i2c-bus.png" alt="I2C chips and bus monitor. Every transfer on the bus next to the chips that answer it." loading="lazy"></div>
+        <figcaption><b>I2C chips and bus monitor</b><span>Every transfer on the bus next to the chips that answer it.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-keypad-lcd.png" alt="Keypad and LCD. A matrix keypad you can press and an HD44780 character display." loading="lazy"></div>
+        <figcaption><b>Keypad and LCD</b><span>A matrix keypad you can press and an HD44780 character display.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-rf-rfid-led.png" alt="Radio, RFID and LEDs. Nokia 5110 screen, two nRF24L01+ radios, an MFRC522 card reader and a WS2812 strip." loading="lazy"></div>
+        <figcaption><b>Radio, RFID and LEDs</b><span>Nokia 5110 screen, two nRF24L01+ radios, an MFRC522 card reader and a WS2812 strip.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-spi-displays.png" alt="SPI bus. An SD card and two TFT screens on one SPI bus." loading="lazy"></div>
+        <figcaption><b>SPI bus</b><span>An SD card and two TFT screens on one SPI bus.</span></figcaption>
+      </figure>
+      <figure class="card shotfig reveal">
+        <div class="frame"><img src="images/drqemu/dev-touch.png" alt="Capacitive touch. A GT911 touch controller and an ST7796 screen." loading="lazy"></div>
+        <figcaption><b>Capacitive touch</b><span>A GT911 touch controller and an ST7796 screen.</span></figcaption>
       </figure>
       <figure class="card shotfig reveal">
         <div class="frame"><img src="images/drqemu/native-wiring.png" alt="Wiring. The chip and its devices; every pin has the color of the chip pin it is connected to." loading="lazy"></div>
         <figcaption><b>Wiring</b><span>The chip and its devices; every pin has the color of the chip pin it is connected to.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/native-lab.png" alt="Lab. The cards the program uses, here the EEPROM of the board." loading="lazy"></div>
-        <figcaption><b>Lab</b><span>The cards the program uses, here the EEPROM of the board.</span></figcaption>
-      </figure>
-      <figure class="card shotfig reveal">
-        <div class="frame"><img src="images/drqemu/native-flasher.png" alt="Flasher. Writes the same image to real boards on the serial ports." loading="lazy"></div>
-        <figcaption><b>Flasher</b><span>Writes the same image to real boards on the serial ports.</span></figcaption>
       </figure>
       </div>
     </div>
