@@ -152,7 +152,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow">Download</p>
       <h1>Get <span translate="no" class="notranslate">DRS</span></h1>
-      <p class="sub">One zip holds everything: the <span translate="no" class="notranslate">Designer</span> and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Windows</span> (x64, 32-bit x86 and ARM64) and <span translate="no" class="notranslate">Linux</span> (x64 and ARM64), and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Android</span>. No installer, no account, no licence server.</p>
+      <p class="sub">One zip holds everything: the <span translate="no" class="notranslate">Designer</span> and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Windows</span> (x64, 32-bit x86 and ARM64) and <span translate="no" class="notranslate">Linux</span> (x64 and ARM64), and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Android</span>. The zip also holds the help pages and the example projects. No installer, no account, no licence server.</p>
       <p class="sub"><strong>This is a beta release.</strong> <span translate="no" class="notranslate">DRS</span> is still being tested, so something may not work as you expect and behaviour may change in later versions.</p>
       <p style="margin:12px 0 0;color:var(--muted);font-size:14.5px">Looking for the <span translate="no" class="notranslate">ESP32</span> emulator? That is <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span>, with its own page and its own zip</a>.</p>
     </div>
@@ -260,9 +260,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* The ONE place to edit for a new release: version, date, the address of the zip and its SHA-256.
    `url` may point anywhere (a file next to this page, or a release page of a code host). Sizes are in MiB. */
 var RELEASE = {
-  version: '1.0.2', date: '2026-12-13',
-  url: 'https://github.com/ErolMicset/ErolMicset.github.io/releases/download/v1.0.2/DRS-v1.0.2-2026-12-13.zip', file: 'DRS-v1.0.2-2026-12-13.zip', size: 686.0,
-  sha256: 'EBDA05CC3EA2F42C2473E07070667377D9713AFCB84646CCB7B7A41FA3C9C388',
+  version: '1.0.3', date: '2026-12-20', exeDate: '2026-12-20',   /* exeDate: the day the programs were built */
+  url: 'https://github.com/ErolMicset/ErolMicset.github.io/releases/download/v1.0.3/DRS-v1.0.3-2026-12-20.zip', file: 'DRS-v1.0.3-2026-12-20.zip', size: 642.1,
+  sha256: '35719F4FEA34474B213E145F66593577AE295D65020B8761DABE5FD9C81100E4',
   tools: [
     ['S7 Test Server', 'S7TestServer.exe', 12.6, 'Answers reads and writes like an S7 PLC: ISO-on-TCP port 102, DB1 to DB3, inputs, outputs, markers, timers and counters.', '08DCA2B09AF60781C7B8D537F7119824984AE8D9B9BFEFEF03ACB2AEC10EEE91'],
     ['OPC UA Test Server', 'OpcUaTestServer.exe', 80.6, 'Port 48400, every security mode, anonymous and user-name login, one tag per data type and a live counter.', '043B9128873DE7E084DD38679369EDFB835977C813E3292EC4CBBB0043FFF131'],
@@ -281,7 +281,7 @@ var RELEASE = {
     { id: 'lin', name: 'Linux', os: 'x64', items: [
       ['Designer', 'drDesign-LX64', 101.6], ['Runner', 'drRunner-LX64', 99.2]] },
     { id: 'linarm', name: 'Linux on ARM', os: 'ARM64 · single-board computers', items: [
-      ['Designer', 'drDesign-LA64', 107.3], ['Runner', 'drRunner-LA64', 104.9]] },
+      ['Designer', 'drDesign-LA64', 107.3], ['Runner', 'drRunner-LA64', 105.0]] },
     { id: 'android', name: 'Android', os: 'phones and tablets', items: [
       ['Runner', 'drRunner-A64.apk', 72.9]] }
   ]
@@ -320,7 +320,7 @@ var RELEASE = {
   $('pk').innerHTML = RELEASE.systems.map(function (s) {
     return '<div class="card reveal' + (s.id === mine ? ' me' : '') + '"><div class="os">' + s.os + '</div><h3>' + nt(s.name) + '</h3><ul>' +
       s.items.map(function (i) {
-        return '<li><span><b>' + nt(i[0]) + '</b><br><span class="path" translate="no">' + i[1] + '</span></span><span class="sz" translate="no">' + mb(i[2]) + '</span></li>';
+        return '<li><span><b>' + nt(i[0]) + '</b><br><span class="path" translate="no">' + i[1] + '</span></span><span class="sz" translate="no" style="text-align:right">' + mb(i[2]) + (RELEASE.exeDate ? '<br>' + RELEASE.exeDate : '') + '</span></li>';
       }).join('') + '</ul></div>';
   }).join('');
 
@@ -346,7 +346,7 @@ var RELEASE = {
     if (best.app) {
       var same = best.app.file === RELEASE.file;
       RELEASE.version = best.v; RELEASE.file = best.app.file; RELEASE.url = best.app.url;
-      if (!same) { RELEASE.sha256 = ''; RELEASE.size = 0; RELEASE.date = (best.app.file.match(/\d{4}-\d{2}-\d{2}/) || [''])[0]; }
+      if (!same) { RELEASE.sha256 = ''; RELEASE.size = 0; RELEASE.exeDate = ''; RELEASE.date = (best.app.file.match(/\d{4}-\d{2}-\d{2}/) || [''])[0]; }
     }
     if (best.tools) RELEASE.toolsZip = best.tools;
     paint();
@@ -359,7 +359,7 @@ var RELEASE = {
   function paint() {
     $('recBtn').href = RELEASE.url;
     $('recBtn').setAttribute('download', RELEASE.file.split('/').pop());
-    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + '</small>' : '');
+    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + (RELEASE.exeDate ? ' · exe ' + RELEASE.exeDate : '') + '</small>' : '');
     $('recMeta').textContent = 'version ' + RELEASE.version + (RELEASE.date ? ' · ' + RELEASE.date : '') + ' · ' + RELEASE.file;
   }
 
