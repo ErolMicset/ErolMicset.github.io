@@ -379,7 +379,7 @@ var RELEASE = {
     }
     $('recBtn').href = RELEASE.url;
     $('recBtn').setAttribute('download', RELEASE.file.split('/').pop());
-    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + (RELEASE.exeDate ? ' · exe ' + RELEASE.exeDate : '') + '</small>' : '');
+    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + (RELEASE.date ? ' · zip ' + RELEASE.date : '') + (RELEASE.exeDate ? ' · exe ' + RELEASE.exeDate : '') + '</small>' : '');
     $('recMeta').textContent = 'version ' + RELEASE.version + (RELEASE.date ? ' · ' + RELEASE.date : '') + ' · ' + RELEASE.file;
   }
   paint();
