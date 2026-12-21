@@ -153,8 +153,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow">Download</p>
       <h1>Get <span translate="no" class="notranslate">DRS</span></h1>
-      <p class="sub">One zip holds everything: the <span translate="no" class="notranslate">Designer</span> and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Windows</span> (x64, 32-bit x86 and ARM64) and <span translate="no" class="notranslate">Linux</span> (x64 and ARM64), and the <span translate="no" class="notranslate">Runner</span> for <span translate="no" class="notranslate">Android</span>. The zip also holds the help pages and the example projects. No installer, no account, no licence server.</p>
-      <p class="sub"><strong>This is a beta release.</strong> <span translate="no" class="notranslate">DRS</span> is still being tested, so something may not work as you expect and behaviour may change in later versions.</p>
+      <p class="sub">1 zip → <span translate="no" class="notranslate">Designer</span> + <span translate="no" class="notranslate">Runner</span> · <span translate="no" class="notranslate">Windows</span> x64/x86/ARM64 · <span translate="no" class="notranslate">Linux</span> x64/ARM64 · <span translate="no" class="notranslate">Android</span> <span translate="no" class="notranslate">Runner</span> · help + examples. No installer · no account · no licence server.</p>
+      <p class="sub"><strong>Beta.</strong> Still in test → things may change.</p>
       <p style="margin:12px 0 0;color:var(--muted);font-size:14.5px">Looking for the <span translate="no" class="notranslate">ESP32</span> emulator? That is <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span>, with its own page and its own zip</a>.</p>
     </div>
   </div>
@@ -180,7 +180,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow">What is inside</p>
       <h2>Pick the file for your system</h2>
-      <p class="sub">Every program is one self-contained file, and all of them sit side by side in the zip. The name says what it is: <span translate="no" class="notranslate">drDesign</span> is the <span translate="no" class="notranslate">Designer</span>, <span translate="no" class="notranslate">drRunner</span> is the <span translate="no" class="notranslate">Runner</span>, and the end of the name is the system.</p>
+      <p class="sub">1 file = 1 program. <span translate="no" class="notranslate">drDesign</span> = <span translate="no" class="notranslate">Designer</span> · <span translate="no" class="notranslate">drRunner</span> = <span translate="no" class="notranslate">Runner</span> · name end = system.</p>
       <div class="pk" id="pk"></div>
     </div>
   </section>
@@ -189,7 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow">Test without the hardware</p>
       <h2>Test servers</h2>
-      <p class="sub">Small programs that stand in for a PLC, an <span translate="no" class="notranslate">OPC UA</span> server, an IP camera and a mail server, so a panel can be built and checked before the real device is on the desk. The test servers live in the notification area of <span translate="no" class="notranslate">Windows</span>. <span translate="no" class="notranslate">ComCapture</span> watches a serial, network, Bluetooth or HID connection byte by byte. They are in the <span translate="no" class="notranslate">tools</span> folder of the same zip.</p>
+      <p class="sub">PLC · <span translate="no" class="notranslate">OPC UA</span> · IP camera · mail server → test a panel without the device. Tray apps. <span translate="no" class="notranslate">ComCapture</span> → serial / network / Bluetooth / HID bytes. Folder: <span translate="no" class="notranslate">tools</span>.</p>
       <div class="pk" id="tl"></div>
     </div>
   </section>
@@ -200,10 +200,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <h2>From the zip to a running panel</h2>
       <div class="plate reveal" id="flow"><p class="pcap" id="flowCap">Download, unpack, start the <span translate="no" class="notranslate">Designer</span>, save a project, start it in the <span translate="no" class="notranslate">Runner</span>.</p></div>
       <div class="notes" style="margin-top:22px">
-        <div class="card reveal"><h3><span translate="no" class="notranslate">Windows</span></h3><p>Unpack the zip and start <span translate="no" class="notranslate">drDesign-X64.exe</span> (<span translate="no" class="notranslate">drDesign-X86.exe</span> on 32-bit <span translate="no" class="notranslate">Windows</span>, <span translate="no" class="notranslate">drDesign-A64.exe</span> on ARM). If SmartScreen asks, choose “More info”, then “Run anyway”: the file is not signed yet.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">Linux</span></h3><p>The files have no extension. Make them runnable once, then start them:</p><pre class="pre" translate="no">chmod +x drDesign-LX64 drRunner-LX64
+        <div class="card reveal"><h3><span translate="no" class="notranslate">Windows</span></h3><p>Unzip → <span translate="no" class="notranslate">drDesign-X64.exe</span> (x86: <span translate="no" class="notranslate">drDesign-X86.exe</span> · ARM: <span translate="no" class="notranslate">drDesign-A64.exe</span>). SmartScreen → More info → Run anyway (not signed yet).</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">Linux</span></h3><p>No extension → make runnable once → start:</p><pre class="pre" translate="no">chmod +x drDesign-LX64 drRunner-LX64
 ./drDesign-LX64</pre></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">Android</span></h3><p>Copy <span translate="no" class="notranslate">drRunner-A64.apk</span> to the device and open it. Android asks once to allow installs from this source. Only the <span translate="no" class="notranslate">Runner</span> exists for <span translate="no" class="notranslate">Android</span>; projects are designed on a desktop.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">Android</span></h3><p><span translate="no" class="notranslate">drRunner-A64.apk</span> → device → open → allow this source once. <span translate="no" class="notranslate">Runner</span> only · design on a desktop.</p></div>
       </div>
     </div>
   </section>
@@ -212,18 +212,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow"><span class="free">Free</span> to use</p>
       <h2>The <span translate="no" class="notranslate">Runner</span> and its licence limit</h2>
-      <p class="sub"><span translate="no" class="notranslate">DRS</span> is completely <span class="free">free</span>, and it is a project that supports education. The <span translate="no" class="notranslate">Runner</span> carries a licence limit for one reason only: to prevent commercial use. The time limit applies to every run, and it does not block tests and experiments. It is not a price tag: the licence key is <span class="free">free</span> too, and nothing in it phones home.</p>
+      <p class="sub"><span translate="no" class="notranslate">DRS</span> = <span class="free">free</span> · supports education. <span translate="no" class="notranslate">Runner</span> limit = only against commercial use · tests OK. Key = <span class="free">free</span> · nothing phones home.</p>
       <div class="notes" style="margin-top:22px">
-        <div class="card reveal"><h3>What the limit does</h3><p>On a device without a licence the project still starts and works. The frame of the scheme turns red, and the <span translate="no" class="notranslate">Runner</span> closes by itself after one minute. A licensed device runs without the red frame and without the timer.</p></div>
-        <div class="card reveal"><h3>Everything works on the desktop</h3><p>The limit is in the <span translate="no" class="notranslate">Runner</span> only. You can design, run, test and watch a project in the <span translate="no" class="notranslate">Designer</span> on a desktop as long as you like, with every component and every connection. A licence is needed only to leave a panel running on its own device.</p></div>
-        <div class="card reveal"><h3>On a phone or a tablet</h3><p>One minute is enough to enter a few parameters and close: set a value, change an address, switch a mode, then leave. Open the project again whenever you need it; each start gives a new minute.</p></div>
+        <div class="card reveal"><h3>What the limit does</h3><p>No licence → project runs · red frame · <span translate="no" class="notranslate">Runner</span> closes after 1 min. Licensed → no frame · no timer.</p></div>
+        <div class="card reveal"><h3>Desktop = no limit</h3><p><span translate="no" class="notranslate">Designer</span> → design · run · test · watch, unlimited. Licence → only for a panel left running on its device.</p></div>
+        <div class="card reveal"><h3>Phone · tablet</h3><p>1 min → set a value · change an address · switch a mode → close. Each start = new minute.</p></div>
         <div class="card reveal"><h3>How to get a licence (<span class="free">free</span>)</h3>
           <ol style="margin:0;padding-left:20px;color:var(--muted)">
-            <li>Run the <span translate="no" class="notranslate">Runner</span> on the device and start a project once. Without a licence it creates <span translate="no" class="notranslate">config.json</span> by itself, in the folder of the <span translate="no" class="notranslate">Runner</span> program (on <span translate="no" class="notranslate">Android</span>: <span translate="no" class="notranslate">/storage/emulated/0/DRS</span>), and writes the encrypted lock of that device into the field <span translate="no" class="notranslate">LicenseKey</span>.</li>
+            <li>Start a project once in <span translate="no" class="notranslate">Runner</span> → <span translate="no" class="notranslate">config.json</span> is created next to <span translate="no" class="notranslate">Runner</span> (<span translate="no" class="notranslate">Android</span>: <span translate="no" class="notranslate">/storage/emulated/0/DRS</span>) with the device lock in <span translate="no" class="notranslate">LicenseKey</span>.</li>
             <li>Send that <span translate="no" class="notranslate">config.json</span> to <a href="#contact" translate="no" class="notranslate">erol.micset@gmail.com</a>.</li>
             <li>You get a key back. Write it into <span translate="no" class="notranslate">config.json</span>, in the field <span translate="no" class="notranslate">License</span>, and start the <span translate="no" class="notranslate">Runner</span> again.</li>
           </ol>
-          <p style="margin-top:10px">The key belongs to the hardware, not to the operating system, so reinstalling the system on the same machine keeps it valid. A phone that is reset to factory settings gets a new identity and needs a new key.</p></div>
+          <p style="margin-top:10px">Key = hardware · OS reinstall OK · phone factory reset → new key.</p></div>
       </div>
     </div>
   </section>
@@ -231,7 +231,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <section>
     <div class="wrap">
       <div class="notes">
-        <div class="card reveal"><h3>What stays the same</h3><p>No account, no telemetry, nothing that phones home. The panel you build today opens in the same program next year: a folder, an executable and your project file.</p></div>
+        <div class="card reveal"><h3>What stays the same</h3><p>No account · no telemetry. Folder + exe + project file → opens the same next year.</p></div>
         <div class="card reveal"><h3>Licences</h3><p>The zip carries <span translate="no" class="notranslate">LICENSE.txt</span> and <span translate="no" class="notranslate">THIRD-PARTY-NOTICES.txt</span>. Read them before you redistribute anything.</p></div>
         <div class="card reveal"><h3>Questions, problems</h3><p>Write to <a href="#contact">us</a>. Say which system, which file and what the screen showed.</p></div>
       </div>
@@ -241,7 +241,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <p class="eyebrow">Contact</p>
       <h2>Talk to us</h2>
-      <p class="sub">Questions, problems, a protocol or a component you miss: write to us. Say which system you use, which file you took and what the screen showed.</p>
+      <p class="sub">Question · problem · missing protocol or component → write: system · file · what the screen showed.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
         <a class="btn primary" href="mailto:erol.micset@gmail.com?subject=DRS%20-%20Digital%20Rebel%20Studio">erol.micset@gmail.com</a>
         <a class="btn ghost" href="https://micset.wixsite.com/micset" target="_blank" rel="noopener"><span translate="no" class="notranslate">Microset</span> projects</a>
