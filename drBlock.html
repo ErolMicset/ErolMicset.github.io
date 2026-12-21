@@ -172,7 +172,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
   <section>
     <div class="wrap">
       <h1>Your own <span translate="no" class="notranslate">ESP32</span> panel, without writing C</h1>
-      <p><strong><span translate="no" class="notranslate">drBlock</span> is free.</strong> With it you build touch panels, <span translate="no" class="notranslate">Modbus</span> panels and remote I/O, serial text panels, web server I/O devices, or a panel and I/O in one. Pick a board, draw the screen with the mouse and tell it in blocks what to do: when Start is pressed, switch this pin on. Try it on your PC. When it behaves as you want, <span translate="no" class="notranslate">drBlock</span> turns it into a program and writes it to the board.</p>
+      <p class="sub"><strong>Free.</strong> Draw the screen &rarr; add blocks &rarr; test on the PC &rarr; Build &rarr; Flash. The board then runs alone.</p>
     </div>
   </section>
   <section id="download">
@@ -184,16 +184,15 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
   </section>
   <section class="alt">
     <div class="wrap">
-      <h2>What you can build</h2>
-      <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-        <div class="card reveal" style="padding:20px"><h3>Industrial panel</h3><p>A PLC or SCADA reads and writes it over Modbus RTU or TCP.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>Text-line panel</h3><p>Your own controller sends plain text lines and the screen shows them.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>Remote Modbus IO</h3><p>A box without a screen whose inputs and outputs a master reads and switches.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>IO with a web page</h3><p>The states are seen and the outputs switched from a phone browser.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>Panel and IO in one</h3><p>Touch screen, inputs and outputs on the same board.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>Printer jobs</h3><p>Lists with totals on a receipt printer.</p></div>
-        <div class="card reveal" style="padding:20px"><h3>Hardware signals</h3><p>PWM dimming, analog output, a pulse counter for encoders and a pulse generator for stepper drivers; they run by themselves while the blocks do other work.</p></div>
+      <h2>5 ways to use it</h2>
+      <div style="display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+        <div class="card reveal" style="padding:20px"><h3>PLC</h3><p>input &rarr; <b>blocks</b> &rarr; output</p></div>
+        <div class="card reveal" style="padding:20px"><h3>HMI</h3><p>PLC &harr; <span translate="no" class="notranslate">Modbus</span> &harr; <b>screen</b></p></div>
+        <div class="card reveal" style="padding:20px"><h3>PLC + HMI</h3><p>blocks + IO + screen, one board</p></div>
+        <div class="card reveal" style="padding:20px"><h3>PLC + Web</h3><p>blocks + IO &harr; phone browser</p></div>
+        <div class="card reveal" style="padding:20px"><h3>PLC + HMI + Web</h3><p>2 boards: screen &harr; <span translate="no" class="notranslate">Modbus</span> &harr; web</p></div>
       </div>
+      <p class="sub" style="margin-top:16px">Also: receipt / label printers, PWM, pulse counter, stepper pulses, SD card, recipes.</p>
     </div>
   </section>
   <section>
