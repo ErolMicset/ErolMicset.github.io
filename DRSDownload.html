@@ -320,7 +320,7 @@ var RELEASE = {
   $('pk').innerHTML = RELEASE.systems.map(function (s) {
     return '<div class="card reveal' + (s.id === mine ? ' me' : '') + '"><div class="os">' + s.os + '</div><h3>' + nt(s.name) + '</h3><ul>' +
       s.items.map(function (i) {
-        return '<li><span><b>' + nt(i[0]) + '</b><br><span class="path" translate="no">' + i[1] + '</span></span><span class="sz" translate="no" style="text-align:right">' + mb(i[2]) + (RELEASE.exeDate ? '<br>' + RELEASE.exeDate : '') + '</span></li>';
+        return '<li><span><b>' + nt(i[0]) + '</b><br><span class="path" translate="no">' + i[1] + '</span></span><span class="sz" translate="no" style="text-align:right">' + mb(i[2]) + '</span></li>';
       }).join('') + '</ul></div>';
   }).join('');
 
