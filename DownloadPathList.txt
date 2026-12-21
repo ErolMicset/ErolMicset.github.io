@@ -24,3 +24,5 @@
 0.0.5 - drBlock-v0.0.5-2026-12-21.zip - https://github.com/ErolMicset/ErolMicset.github.io/releases/download/drblock-v0.0.5/drBlock-v0.0.5-2026-12-21.zip
 0.0.6 - drBlock-v0.0.6-2026-12-21.zip - https://github.com/ErolMicset/ErolMicset.github.io/releases/download/drblock-v0.0.6/drBlock-v0.0.6-2026-12-21.zip
 1.4.0 - drQEmu-v1.4.0-2026-12-20.zip - https://github.com/ErolMicset/ErolMicset.github.io/releases/download/v1.4.0/drQEmu-v1.4.0-2026-12-20.zip
+0.0.7 - drBlock-v0.0.7-2026-12-21.zip - https://github.com/ErolMicset/ErolMicset.github.io/releases/download/drblock-v0.0.7/drBlock-v0.0.7-2026-12-21.zip
+1.4.1 - drQEmu-v1.4.1-2026-12-21.zip - https://github.com/ErolMicset/ErolMicset.github.io/releases/download/v1.4.1/drQEmu-v1.4.1-2026-12-21.zip
