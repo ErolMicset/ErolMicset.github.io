@@ -174,7 +174,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <span class="badge" translate="no">Olympus PLC</span>
       <h1>A programmable controller you can build on</h1>
-      <p class="sub"><span translate="no" class="notranslate">Olympus</span> is a developer <span translate="no" class="notranslate">PLC</span> built around an <span translate="no" class="notranslate">ESP32</span>. It has been tested. It talks over serial, <span translate="no" class="notranslate">RS485</span>, <span translate="no" class="notranslate">Bluetooth</span> and <span translate="no" class="notranslate">WiFi</span>, keeps its data on a memory card, and takes plug-in input and output modules, so you can use it as it is or build your own controller on the same idea.</p>
+      <p class="sub"><b><span translate="no" class="notranslate">Olympus</span> = developer <span translate="no" class="notranslate">PLC</span> on <span translate="no" class="notranslate">ESP32</span>.</b> Tested. Serial &middot; RS485 &middot; BT &middot; WiFi &middot; SD &middot; plug-in modules. Use as is or build your own.</p>
     </div>
   </div>
 
@@ -208,7 +208,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <p class="eyebrow">With <span translate="no" class="notranslate">DRS</span></p>
       <h2>How a panel talks to it</h2>
-      <p class="sub">A <span translate="no" class="notranslate">DRS</span> panel reads and writes the controller through the <span translate="no" class="notranslate">LZ</span> protocol: one tag in each request, one answer back. <a href="DRS.html"><span translate="no" class="notranslate">DRS</span></a> is the studio that draws the panel.</p>
+      <p class="sub"><span translate="no" class="notranslate">DRS</span> panel &harr; <span translate="no" class="notranslate">LZ</span> (1 tag &rarr; 1 answer) &harr; controller.</p>
       <div data-lzflow style="margin-top:22px"></div>
     </div>
   </section>
@@ -218,12 +218,12 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="eyebrow">What it has</p>
       <h2>Features</h2>
       <div class="notes" style="margin-top:18px">
-        <div class="card reveal"><h3>Communication</h3><p><span translate="no" class="notranslate">USB</span> serial, <span translate="no" class="notranslate">RS232</span> or <span translate="no" class="notranslate">TTL</span>, <span translate="no" class="notranslate">RS485</span>, <span translate="no" class="notranslate">Bluetooth</span> and <span translate="no" class="notranslate">WiFi</span>.</p></div>
-        <div class="card reveal"><h3>Storage and interface</h3><p>A <span translate="no" class="notranslate">Micro SD</span> card for a <span translate="no" class="notranslate">SQLite</span> database, an <span translate="no" class="notranslate">OLED</span> display, a keypad, and a real-time clock with <span translate="no" class="notranslate">RAM</span>.</p></div>
-        <div class="card reveal"><h3>Inputs and outputs</h3><p>Ten flexible multifunction points: <span translate="no" class="notranslate">TTL</span>, analog input and output, <span translate="no" class="notranslate">NPN</span> or <span translate="no" class="notranslate">PNP</span> digital outputs and relay outputs. Each point can be set as an input or an output.</p></div>
-        <div class="card reveal"><h3>Also on the board</h3><p>An infrared receiver, <span translate="no" class="notranslate">I2C</span>, a 0 to 10 V analog output and a reset button.</p></div>
-        <div class="card reveal"><h3>Modules</h3><p>Fixed or plug-and-play digital and analog modules through sockets; <span translate="no" class="notranslate">DIP</span> and <span translate="no" class="notranslate">SMD</span> assembly and custom soldering are possible, so you can build your own controller.</p></div>
-        <div class="card reveal"><h3>Programming</h3><p>It uploads from the <span translate="no" class="notranslate">Arduino IDE</span> over <span translate="no" class="notranslate">USB</span> automatically, without pressing any button.</p></div>
+        <div class="card reveal"><h3>Communication</h3><p>USB &middot; RS232/TTL &middot; RS485 &middot; BT &middot; WiFi</p></div>
+        <div class="card reveal"><h3>Storage and interface</h3><p>SD (SQLite) &middot; OLED &middot; keypad &middot; RTC</p></div>
+        <div class="card reveal"><h3>Inputs and outputs</h3><p>10 points, each in or out: TTL &middot; analog &middot; NPN/PNP &middot; relay</p></div>
+        <div class="card reveal"><h3>Also on the board</h3><p>IR &middot; I2C &middot; 0-10 V out &middot; reset</p></div>
+        <div class="card reveal"><h3>Modules</h3><p>fixed or plug-and-play digital / analog &middot; build your own</p></div>
+        <div class="card reveal"><h3>Programming</h3><p>Arduino IDE &rarr; USB &rarr; uploads, no button</p></div>
       </div>
     </div>
   </section>
