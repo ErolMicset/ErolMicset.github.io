@@ -276,7 +276,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
 @media print{.js .reveal,.js .flow svg{opacity:1!important;transform:none!important}.js .flow .fe{stroke-dashoffset:0}}
 </style>
 <link rel="stylesheet" href="site.css?v=823ed131">
-<style>.free{color:#22c55e;font-weight:700}</style>
+<style>.free{color:#22c55e;font-weight:700}details.more{margin-top:14px}details.more>summary{cursor:pointer;display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-weight:600}details.more[open]>summary{margin-bottom:14px}</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -375,8 +375,8 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
 <div class="hero">
   <div class="wrap">
     <h1>Draw the panel.<br><em>Wire it to the plant.</em></h1>
-    <p class="lead"><span translate="no" class="notranslate">Digital Rebel Studio</span> is a visual studio for HMI, SCADA and IoT screens. Draw the panel, connect it to your machines, and it is ready for the shift: alarms the operator confirms, users who only see what they may touch, a record of who changed what, and history you can page through day by day. The same project file runs on a workstation, a panel PC or a tablet.</p>
-    <p class="lead" style="margin-top:14px"><b>A <span class="free">free</span> HMI and SCADA for embedded systems and microcontroller developers.</b> Any board you program, with the <span translate="no" class="notranslate">Arduino IDE</span> or in your own firmware, gets a panel: <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">Arduino</span>, <span translate="no" class="notranslate">Atmel</span> (<span translate="no" class="notranslate">AVR</span>), <span translate="no" class="notranslate">PIC</span>, <span translate="no" class="notranslate">Raspberry Pi</span>, <span translate="no" class="notranslate">Raspberry Pi Pico</span>, <span translate="no" class="notranslate">Radxa</span>, <span translate="no" class="notranslate">LattePanda</span> and every other embedded board. Boards that run <span translate="no" class="notranslate">Linux</span> or <span translate="no" class="notranslate">Windows</span> on <span translate="no" class="notranslate">x64</span> or <span translate="no" class="notranslate">ARM64</span>, such as a <span translate="no" class="notranslate">Raspberry Pi</span>, a <span translate="no" class="notranslate">Radxa</span> or a <span translate="no" class="notranslate">LattePanda</span>, can also run the <span translate="no" class="notranslate">DRS</span> Runner and show the panel themselves. The board talks to <span translate="no" class="notranslate">DRS</span> through the <span translate="no" class="notranslate">LZ</span> protocol over a serial port, <span translate="no" class="notranslate">TCP</span> or <span translate="no" class="notranslate">Bluetooth</span>, or through <span translate="no" class="notranslate">Modbus</span>.</p>
+    <p class="lead"><b>Draw the panel &rarr; connect the machines &rarr; Run.</b> Alarms, users, audit, history built in. One project file: PC, panel PC, tablet.</p>
+    <p class="lead" style="margin-top:14px"><b>A <span class="free">free</span> HMI and SCADA for embedded developers.</b> <span translate="no" class="notranslate">ESP32</span>, Arduino, AVR, PIC, Raspberry Pi, Pico, Radxa, LattePanda &rarr; serial, TCP, Bluetooth, MQTT, Modbus &rarr; panel on <span translate="no" class="notranslate">Windows</span>, <span translate="no" class="notranslate">Linux</span>, <span translate="no" class="notranslate">Android</span>. ESP32 without a PC: <a href="drBlock.html">drBlock</a>.</p>
     <div class="cta">
       <a class="btn primary" href="#operations">What the operator gets</a>
       <a class="btn ghost" href="Embedded.html">For embedded developers</a>
@@ -605,6 +605,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <p class="eyebrow">Logic</p>
     <h2>Three ways to say what should happen</h2>
     <p class="sub">They are not alternatives you pick once. They live in the same scheme, reach the same objects by name, and call each other freely.</p>
+    <details class="more"><summary>Show details</summary>
 
     <div class="grid g3">
 
@@ -701,6 +702,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </ul>
       </div>
     </div>
+    </details>
   </div>
 </section>
 
@@ -710,6 +712,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <p class="eyebrow">Operations</p>
     <h2>Ready for the shift, not just the demo</h2>
     <p class="sub">A screen that shows values is the easy half. The other half is what a plant needs every day: alarms someone answers, people who may only touch their part, a record of every change, and the history behind a problem. All four are components you drop into the project — no second product, no extra server.</p>
+    <details class="more"><summary>Show details</summary>
 
     <div class="grid g2">
 
@@ -886,6 +889,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </ul>
       </div>
     </div>
+    </details>
   </div>
 </section>
 
@@ -1370,6 +1374,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <p class="eyebrow">Connectivity</p>
     <h2>Down to the register, up to the browser</h2>
     <p class="sub">Twenty-seven of the 90 components are connectivity. <span translate="no" class="notranslate">DRS</span> is a client to your plant and, at the same moment, a server to whoever needs the data next.</p>
+    <details class="more"><summary>Show details</summary>
 
     <div class="plate" style="margin-bottom:30px">
       <svg viewBox="0 0 1220 400" role="img" aria-label="Topology: field devices reach DRS over Modbus, S7, OPC UA, serial, board buses and IP cameras; inside DRS the protocol containers hold their tags and feed the panel logic; outward DRS serves HTTP, TCP, JSON and remote-control clients, and writes to databases, logs and reports.">
@@ -1643,6 +1648,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         <p style="margin:14px 0 0;color:var(--muted);font-size:14.5px">Opens a serial port, a <span translate="no" class="notranslate">TCP</span> or <span translate="no" class="notranslate">UDP</span> connection, a Bluetooth or <span translate="no" class="notranslate">BLE</span> device or a <span translate="no" class="notranslate">HID</span> device, shows the bytes that come in and sends your own, so a device can be checked before it is wired into a panel.</p>
       </div>
     </div>
+    </details>
   </div>
 </section>
 
@@ -1652,6 +1658,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <p class="eyebrow">Data &amp; reports</p>
     <h2>Log it, query it, print it</h2>
     <p class="sub">A panel that cannot produce a shift report is half a panel. <span translate="no" class="notranslate">DRS</span> carries its own database clients and a banded report designer, so the paperwork lives in the same project as the screen.</p>
+    <details class="more"><summary>Show details</summary>
 
     <div class="split">
       <figure class="card" style="margin:0">
@@ -1721,6 +1728,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="flow" data-flow="data"><p class="flowtext">An operator types a value; it becomes a bound query parameter. The query runs on <span translate="no" class="notranslate">Firebird</span>, <span translate="no" class="notranslate">PostgreSQL</span>, <span translate="no" class="notranslate">MySQL</span>, <span translate="no" class="notranslate">SQL Server</span> or a <span translate="no" class="notranslate">CSV</span> table. The results bind straight to components or fill the bands of a report, which is printed or written as <span translate="no" class="notranslate">PDF</span>, <span translate="no" class="notranslate">XLSX</span>, <span translate="no" class="notranslate">DOCX</span>, <span translate="no" class="notranslate">HTML</span> or text.</p></div>
   <p class="pcap">Figure 7 &mdash; from an entry to a printout.</p>
 </div>
+    </details>
   </div>
 </section>
 
