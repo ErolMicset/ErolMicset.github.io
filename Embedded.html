@@ -183,8 +183,8 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <span class="badge" translate="no">DRS · for embedded developers · beta</span>
       <h1>A <span class="free">free</span> control panel for every board you build</h1>
-      <p class="sub"><span translate="no" class="notranslate">DRS</span> draws the panel for your <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">Arduino</span>, <span translate="no" class="notranslate">Atmel</span> (<span translate="no" class="notranslate">AVR</span>), <span translate="no" class="notranslate">PIC</span>, <span translate="no" class="notranslate">Raspberry Pi</span>, <span translate="no" class="notranslate">Raspberry Pi Pico</span>, <span translate="no" class="notranslate">Radxa</span> or <span translate="no" class="notranslate">LattePanda</span> project, and then stores, prints and passes on what the board reports. Test benches, parameter screens, home automation and data logging all use the same tool, and it costs nothing.</p>
-      <p class="sub" style="margin-top:12px"><strong>This is a beta release.</strong> It is still being tested, so something may not work as you expect. <a href="#join">Tell us what you find</a>.</p>
+      <p class="sub"><span translate="no" class="notranslate">ESP32</span> · <span translate="no" class="notranslate">Arduino</span> · <span translate="no" class="notranslate">AVR</span> · <span translate="no" class="notranslate">PIC</span> · <span translate="no" class="notranslate">Raspberry Pi</span> · <span translate="no" class="notranslate">Pico</span> · <span translate="no" class="notranslate">Radxa</span> · <span translate="no" class="notranslate">LattePanda</span> → panel → store · print · pass on. Test bench · parameters · home · logging. Same tool, <span class="free">free</span>.</p>
+      <p class="sub" style="margin-top:12px"><strong>Beta.</strong> Still in test → <a href="#join">tell us what you find</a>.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
         <a class="btn primary" href="DRSDownload.html">Download <span translate="no" class="notranslate">DRS</span></a>
         <a class="btn ghost" href="DRS.html">Everything <span translate="no" class="notranslate">DRS</span> does</a>
@@ -196,12 +196,12 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <p class="eyebrow">Who it is for</p>
       <h2>Made for people who build things</h2>
-      <p class="sub">No account, no licence key, no licence server and no fee, for a school project, a course, a thesis or a product. It works offline, so it also runs in a lab with no internet.</p>
+      <p class="sub">No account · no key · no fee · school · thesis · product. Offline → lab OK.</p>
       <div class="notes" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-        <div class="card reveal"><h3>Students</h3><p>See how a real panel talks to a real board. Build the control panel for your project instead of reading a serial monitor, and show it at the exam.</p></div>
-        <div class="card reveal"><h3>Teachers</h3><p>Teach automation, <span translate="no" class="notranslate">IoT</span> and embedded courses with one <span class="free">free</span> tool. The same project file runs on <span translate="no" class="notranslate">Windows</span>, <span translate="no" class="notranslate">Linux</span> and <span translate="no" class="notranslate">Android</span>, and with <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a> every student can practise at home with no board.</p></div>
-        <div class="card reveal"><h3>Hobbyists</h3><p>Give the workshop, the greenhouse or the house a proper panel: buttons, dials, charts and alarms on a tablet or a screen next to the project.</p></div>
-        <div class="card reveal"><h3>Embedded engineers</h3><p>Build a test bench for your firmware, tune parameters while it runs and keep a log of every change, without writing a user-interface program.</p></div>
+        <div class="card reveal"><h3>Students</h3><p>Real panel ↔ real board. Panel instead of serial monitor → show it at the exam.</p></div>
+        <div class="card reveal"><h3>Teachers</h3><p>Automation · <span translate="no" class="notranslate">IoT</span> · embedded → 1 <span class="free">free</span> tool. <span translate="no" class="notranslate">Windows</span> · <span translate="no" class="notranslate">Linux</span> · <span translate="no" class="notranslate">Android</span>. <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a> → practise at home, no board.</p></div>
+        <div class="card reveal"><h3>Hobbyists</h3><p>Workshop · greenhouse · house → buttons · dials · charts · alarms on a tablet.</p></div>
+        <div class="card reveal"><h3>Embedded engineers</h3><p>Firmware test bench · tune live · log every change. No UI code.</p></div>
       </div>
     </div>
   </section>
@@ -210,17 +210,17 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <p class="eyebrow">Connect</p>
       <h2>Any board, four ways to talk</h2>
-      <p class="sub">Pick what your board already speaks. A board does not need a special chip: if it can send and receive bytes, it can have a panel.</p>
+      <p class="sub">Use what the board speaks. Sends + receives bytes → can have a panel.</p>
       <div class="notes" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-        <div class="card reveal"><h3><span translate="no" class="notranslate">LZ</span> protocol</h3><p>One tag in each request, one answer back, over a serial port, <span translate="no" class="notranslate">TCP</span> or <span translate="no" class="notranslate">Bluetooth</span>. It is written for the <span translate="no" class="notranslate">Arduino</span> way of programming, so it fits every microcontroller.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">MQTT</span></h3><p><span translate="no" class="notranslate">DRS</span> has its own broker and also connects to the one you already run. Topics become values on the panel and back.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">LZ</span> protocol</h3><p>1 tag → 1 answer · serial · <span translate="no" class="notranslate">TCP</span> · <span translate="no" class="notranslate">Bluetooth</span>. <span translate="no" class="notranslate">Arduino</span> style → any MCU.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">MQTT</span></h3><p>Own broker or yours. Topic ↔ panel value.</p></div>
         <div class="card reveal"><h3><span translate="no" class="notranslate">REST</span> over <span translate="no" class="notranslate">HTTP</span></h3><p>The board posts its readings to <span translate="no" class="notranslate">DRS</span> with a plain <span translate="no" class="notranslate">HTTP</span> request. Nothing to install on the board.</p></div>
         <div class="card reveal"><h3><span translate="no" class="notranslate">Modbus</span></h3><p>A board or a <span translate="no" class="notranslate">PLC</span> that already speaks <span translate="no" class="notranslate">Modbus</span> needs no <span translate="no" class="notranslate">LZ</span> at all.</p></div>
       </div>
       <ul class="boards" aria-label="Boards">
         <li translate="no">ESP32</li><li translate="no">Arduino</li><li translate="no">Atmel AVR</li><li translate="no">PIC</li><li translate="no">Raspberry Pi</li><li translate="no">Raspberry Pi Pico</li><li translate="no">Radxa</li><li translate="no">LattePanda</li><li>and every other embedded board</li>
       </ul>
-      <p class="sub" style="margin-top:16px">Boards that run <span translate="no" class="notranslate">Linux</span> or <span translate="no" class="notranslate">Windows</span> on <span translate="no" class="notranslate">x64</span> or <span translate="no" class="notranslate">ARM64</span>, such as a <span translate="no" class="notranslate">Raspberry Pi</span>, a <span translate="no" class="notranslate">Radxa</span> or a <span translate="no" class="notranslate">LattePanda</span>, can also run the <span translate="no" class="notranslate">DRS</span> Runner and show the panel themselves.</p>
+      <p class="sub" style="margin-top:16px"><span translate="no" class="notranslate">Linux</span> / <span translate="no" class="notranslate">Windows</span> board (<span translate="no" class="notranslate">x64</span> · <span translate="no" class="notranslate">ARM64</span>: <span translate="no" class="notranslate">Raspberry Pi</span> · <span translate="no" class="notranslate">Radxa</span> · <span translate="no" class="notranslate">LattePanda</span>) → runs the <span translate="no" class="notranslate">DRS</span> Runner itself.</p>
     </div>
   </section>
 
@@ -228,7 +228,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
     <div class="wrap">
       <p class="eyebrow">How it works</p>
       <h2><span translate="no" class="notranslate">DRS</span> writes the <span translate="no" class="notranslate">Arduino</span> sketch for you</h2>
-      <p class="sub">You do not write a protocol or a user-interface program. Draw the panel, and <span translate="no" class="notranslate">DRS</span> generates the board side from the same tags.</p>
+      <p class="sub">No protocol code · no UI code. Draw the panel → <span translate="no" class="notranslate">DRS</span> generates the board side from the same tags.</p>
       <details class="more"><summary>Show details</summary>
       <div class="steps">
         <div class="card reveal"><h3>Draw the panel</h3><p>Add an <span translate="no" class="notranslate">LZ</span> client and its tags: <span translate="no" class="notranslate">Led</span>, <span translate="no" class="notranslate">Button</span>, <span translate="no" class="notranslate">Analog</span>. Link a switch, a button and a dial to them.</p></div>
@@ -270,12 +270,12 @@ void loop() {
       <h2>A face for your firmware</h2>
       <p class="sub">Draw the panel, link each control to a value on the board, and the board answers.</p>
       <div class="notes" style="margin-top:18px">
-        <div class="card reveal"><h3>Test interfaces</h3><p>Buttons, switches, sliders, dials and <span translate="no" class="notranslate">LED</span>s linked to the values on the board. Press, turn and watch it answer.</p></div>
-        <div class="card reveal"><h3>Set parameters</h3><p>Change set points, gains, thresholds, timings and calibration values while the board runs. Write the value from the panel and the board receives it, with no re-flash.</p></div>
-        <div class="card reveal"><h3>Watch values live</h3><p>Sensors, counters and states as numbers, gauges and trend charts, with a history you can page through day by day.</p></div>
-        <div class="card reveal"><h3>Lab and production fixtures</h3><p>A panel for the test fixture or the line: pass and fail indicators, users who may only touch what they are allowed to, and a record of who changed what.</p></div>
-        <div class="card reveal"><h3>Test before the hardware exists</h3><p>Run your program in <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a>, an emulated <span translate="no" class="notranslate">ESP32</span>, and build and check the panel with no board on the desk.</p></div>
-        <div class="card reveal"><h3>Next to the machine</h3><p>The same project file runs on a workstation, a panel <span translate="no" class="notranslate">PC</span>, a single-board computer or a tablet, so the panel you built at your desk can stay on the bench.</p></div>
+        <div class="card reveal"><h3>Test interfaces</h3><p>Button · switch · slider · dial · <span translate="no" class="notranslate">LED</span> ↔ board value. Press → watch.</p></div>
+        <div class="card reveal"><h3>Set parameters</h3><p>Set point · gain · threshold · timing · calibration → write live, no re-flash.</p></div>
+        <div class="card reveal"><h3>Watch values live</h3><p>Sensor · counter · state → number · gauge · trend · daily history.</p></div>
+        <div class="card reveal"><h3>Lab and production fixtures</h3><p>Pass / fail · user rights · who changed what.</p></div>
+        <div class="card reveal"><h3>Test before the hardware exists</h3><p>Program → <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a> (emulated <span translate="no" class="notranslate">ESP32</span>) → panel, no board.</p></div>
+        <div class="card reveal"><h3>Next to the machine</h3><p>1 project → workstation · panel <span translate="no" class="notranslate">PC</span> · SBC · tablet.</p></div>
       </div>
     </div>
   </section>
@@ -287,8 +287,8 @@ void loop() {
       <p class="sub">No server to build and no cloud to pay for.</p>
       <div class="steps">
         <div class="card reveal"><h3>Sensors and switches</h3><p>Rooms, doors, lights and heating, on any boards you like.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">Zigbee</span> or <span translate="no" class="notranslate">ESP32</span> coordinator</h3><p>A <span translate="no" class="notranslate">Zigbee</span> coordinator, which already publishes its devices to an <span translate="no" class="notranslate">MQTT</span> server, or an <span translate="no" class="notranslate">ESP32</span> that gathers your own sensors, connects straight to the <span translate="no" class="notranslate">DRS</span> <span translate="no" class="notranslate">MQTT</span> server.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">DRS</span> with its own broker</h3><p>The broker runs inside <span translate="no" class="notranslate">DRS</span>. Topics such as <span translate="no" class="notranslate">home/room1/temperature</span> become values on the panel.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">Zigbee</span> or <span translate="no" class="notranslate">ESP32</span> coordinator</h3><p><span translate="no" class="notranslate">Zigbee</span> coordinator / <span translate="no" class="notranslate">ESP32</span> sensors → <span translate="no" class="notranslate">MQTT</span> → <span translate="no" class="notranslate">DRS</span>.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">DRS</span> with its own broker</h3><p>Broker inside <span translate="no" class="notranslate">DRS</span>. <span translate="no" class="notranslate">home/room1/temperature</span> → panel value.</p></div>
         <div class="card reveal"><h3>The panel</h3><p>Control and watch the house from a tablet or a wall screen, with alarms you confirm.</p></div>
       </div>
     </div>
@@ -298,12 +298,12 @@ void loop() {
     <div class="wrap">
       <p class="eyebrow">On the board itself</p>
       <h2>No firmware at all on a single-board computer</h2>
-      <p class="sub">On a <span translate="no" class="notranslate">Raspberry Pi</span>, a <span translate="no" class="notranslate">Radxa</span> or any other <span translate="no" class="notranslate">Linux</span> board with pins, <span translate="no" class="notranslate">DRS</span> reaches the hardware directly. There is nothing to flash and no sketch to write: the panel and the pins live in the same project.</p>
+      <p class="sub"><span translate="no" class="notranslate">Raspberry Pi</span> · <span translate="no" class="notranslate">Radxa</span> · <span translate="no" class="notranslate">Linux</span> board → pins direct. No flash · no sketch · panel + pins = 1 project.</p>
       <div class="notes" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
         <div class="card reveal"><h3><span translate="no" class="notranslate">GPIO</span></h3><p>Read inputs and drive outputs on the header pins. Link a pin to a switch, a lamp or a block.</p></div>
         <div class="card reveal"><h3><span translate="no" class="notranslate">PWM</span></h3><p>Dim a lamp, set a heater or move a servo from a slider on the panel.</p></div>
-        <div class="card reveal"><h3><span translate="no" class="notranslate">I2C</span> and <span translate="no" class="notranslate">SPI</span></h3><p>Talk to sensors, converters, displays and memory chips on the bus. Write bytes, read bytes, or write a register address and read the answer in one step.</p></div>
-        <div class="card reveal"><h3>Then pass it on</h3><p>The same board can log the values, serve them over <span translate="no" class="notranslate">MQTT</span> or <span translate="no" class="notranslate">REST</span>, and show the panel on its own screen.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">I2C</span> and <span translate="no" class="notranslate">SPI</span></h3><p>Sensor · converter · display · memory. Write · read · register → answer in 1 step.</p></div>
+        <div class="card reveal"><h3>Then pass it on</h3><p>Same board → log · <span translate="no" class="notranslate">MQTT</span> / <span translate="no" class="notranslate">REST</span> · own screen.</p></div>
       </div>
       <p class="sub" style="margin-top:16px">Pin, <span translate="no" class="notranslate">I2C</span> and <span translate="no" class="notranslate">SPI</span> access is available on <span translate="no" class="notranslate">Linux</span> boards.</p>
     </div>
@@ -314,11 +314,11 @@ void loop() {
       <p class="eyebrow">Also in the box</p>
       <h2>More than a board</h2>
       <div class="notes" style="margin-top:18px">
-        <div class="card reveal"><h3><span translate="no" class="notranslate">PLC</span> and industrial</h3><p>Siemens <span translate="no" class="notranslate">S7</span>, <span translate="no" class="notranslate">OPC UA</span> and <span translate="no" class="notranslate">Modbus</span> sit next to your boards on the same panel, so a prototype and the machine it will join can be watched together.</p></div>
-        <div class="card reveal"><h3>Cameras, barcodes and <span translate="no" class="notranslate">QR</span></h3><p>Show an <span translate="no" class="notranslate">IP</span> camera beside the controls, draw barcodes and <span translate="no" class="notranslate">QR</span> codes for labels, and talk to a <span translate="no" class="notranslate">HID</span> device.</p></div>
+        <div class="card reveal"><h3><span translate="no" class="notranslate">PLC</span> and industrial</h3><p><span translate="no" class="notranslate">S7</span> · <span translate="no" class="notranslate">OPC UA</span> · <span translate="no" class="notranslate">Modbus</span> + your boards → 1 panel.</p></div>
+        <div class="card reveal"><h3>Cameras, barcodes and <span translate="no" class="notranslate">QR</span></h3><p><span translate="no" class="notranslate">IP</span> camera · barcode · <span translate="no" class="notranslate">QR</span> labels · <span translate="no" class="notranslate">HID</span> device.</p></div>
         <div class="card reveal"><h3>Alerts</h3><p>Alarms with confirmation, and mail when something needs a person.</p></div>
-        <div class="card reveal"><h3>Recipes and users</h3><p>Store whole parameter sets for different products and load one with a click. Decide who may change what.</p></div>
-        <div class="card reveal"><h3>Control from afar</h3><p>The remote control server shows the running panel in a browser on another machine and takes its input back.</p></div>
+        <div class="card reveal"><h3>Recipes and users</h3><p>Parameter sets → load with 1 click. Rights per user.</p></div>
+        <div class="card reveal"><h3>Control from afar</h3><p>Remote server → running panel in a browser · input back.</p></div>
       </div>
     </div>
   </section>
@@ -327,7 +327,7 @@ void loop() {
     <div class="wrap">
       <p class="eyebrow">Gateway</p>
       <h2>Put <span translate="no" class="notranslate">DRS</span> between your devices and the outside</h2>
-      <p class="sub">Zigbee coordinators and your own boards already speak <span translate="no" class="notranslate">MQTT</span>. Connect them straight to the <span translate="no" class="notranslate">DRS</span> <span translate="no" class="notranslate">MQTT</span> server, and open the data to the web and to other systems from the same place, as a gateway you set up in minutes instead of a separate service to deploy.</p>
+      <p class="sub"><span translate="no" class="notranslate">Zigbee</span> + boards → <span translate="no" class="notranslate">MQTT</span> → <span translate="no" class="notranslate">DRS</span> server → web + other systems. Gateway in minutes, no extra service.</p>
       <details class="more"><summary>Show details</summary>
       <div class="notes" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
         <div class="card reveal"><h3><span translate="no" class="notranslate">MQTT</span> to <span translate="no" class="notranslate">REST</span> and the web</h3><p>What a <span translate="no" class="notranslate">Zigbee</span> coordinator or a board publishes to the <span translate="no" class="notranslate">MQTT</span> server is also offered as <span translate="no" class="notranslate">REST</span> endpoints and web pages, so a browser, an app or an <span translate="no" class="notranslate">ERP</span> can read it without speaking <span translate="no" class="notranslate">MQTT</span>. A web request can publish back to a topic.</p></div>
@@ -362,8 +362,8 @@ void loop() {
       <p class="eyebrow">Your own code</p>
       <h2>Write the parts only you know</h2>
       <div class="notes" style="margin-top:18px">
-        <div class="card reveal"><h3>Functions in a <span translate="no" class="notranslate">DLL</span></h3><p>A frame decoder for your board, a sensor conversion, calibration maths: write them in your own compiled library. <span translate="no" class="notranslate">DRS</span> brings its functions into blocks and scripts, so the panel calls them like built-in ones.</p></div>
-        <div class="card reveal"><h3>Blocks and scripts</h3><p>Put the interlocks, limits and sequences in the panel, in blocks or in a script, and change them without touching the firmware or flashing the board again.</p></div>
+        <div class="card reveal"><h3>Functions in a <span translate="no" class="notranslate">DLL</span></h3><p>Frame decoder · conversion · calibration → your <span translate="no" class="notranslate">DLL</span> → blocks + scripts call it like built-ins.</p></div>
+        <div class="card reveal"><h3>Blocks and scripts</h3><p>Interlocks · limits · sequences → in the panel. Change without re-flash.</p></div>
       </div>
     </div>
   </section>
@@ -372,7 +372,7 @@ void loop() {
     <div class="wrap">
       <p class="eyebrow">Join in</p>
       <h2>Help us make it better</h2>
-      <p class="sub"><span translate="no" class="notranslate">DRS</span> is <span class="free">free</span> and in beta, so every bug you find helps everyone who comes after you. You do not need to write code: report a bug, tell us a component, a protocol or a board you miss, or show a panel you built.</p>
+      <p class="sub"><span translate="no" class="notranslate">DRS</span> = <span class="free">free</span> + beta → every bug helps. No code needed: bug · missing component / protocol / board · your panel.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
         <a class="btn primary" href="https://github.com/ErolMicset/ErolMicset.github.io/issues/new?template=bug_report.yml" target="_blank" rel="noopener">Report a bug</a>
         <a class="btn ghost" href="https://github.com/ErolMicset/ErolMicset.github.io/issues/new?template=feature_request.yml" target="_blank" rel="noopener">Suggest an idea</a>
@@ -385,7 +385,7 @@ void loop() {
     <div class="wrap">
       <p class="eyebrow">Contact</p>
       <h2>Talk to us</h2>
-      <p class="sub">Questions, a protocol or a board you miss, a panel you want to show: write to us. Say which board and system you use; a picture helps.</p>
+      <p class="sub">Question · missing protocol or board · your panel → write: board + system · a picture helps.</p>
       <p style="font-size:19px;font-weight:600;margin:14px 0 18px"><a href="mailto:erol.micset@gmail.com?subject=DRS%20for%20embedded%20developers">erol.micset@gmail.com</a></p>
     </div>
   </section>
