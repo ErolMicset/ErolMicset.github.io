@@ -387,7 +387,7 @@ var RELEASE = {
   var mine = /win/i.test(plat) ? 'Windows' : /linux|x11/i.test(plat) ? 'Linux' : '';
   $('pk').innerHTML = RELEASE.files.map(function (f) {
     var me = mine && f[1].indexOf(mine) === 0;
-    return '<div class="card reveal' + (me ? ' me' : '') + '"><div class="os">' + f[1] + '</div><h3>' + nt(f[0]) + '</h3><p class="path" translate="no" style="margin:6px 0 0">' + f[2] + '</p><p class="sz" translate="no" style="margin:6px 0 0">' + mb(f[3]) + (f[4] ? ' · ' + f[4] : '') + '</p></div>';
+    return '<div class="card reveal' + (me ? ' me' : '') + '"><div class="os">' + f[1] + '</div><h3>' + nt(f[0]) + '</h3><p class="path" translate="no" style="margin:6px 0 0">' + f[2] + '</p><p class="sz" translate="no" style="margin:6px 0 0">' + mb(f[3]) + '</p></div>';
   }).join('');
 
   function cmp(a, b) { var x = a.split('.'), y = b.split('.'); for (var i = 0; i < Math.max(x.length, y.length); i++) { var d = (+x[i] || 0) - (+y[i] || 0); if (d) return d; } return 0; }
