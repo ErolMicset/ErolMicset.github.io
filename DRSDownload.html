@@ -309,7 +309,7 @@ var RELEASE = {
   var rec = RELEASE.systems.filter(function (s) { return s.id === mine; })[0];
   $('recBtn').href = RELEASE.url;
   $('recBtn').setAttribute('download', RELEASE.file);
-  $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + ' <small style="opacity:.7">· ' + mb(RELEASE.size) + ' · zip ' + RELEASE.date + '</small>';
+  $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + ' <small style="opacity:.7">· ' + mb(RELEASE.size) + ' · ' + RELEASE.date + '</small>';
   $('recMeta').textContent = 'version ' + RELEASE.version + ' · ' + RELEASE.date + ' · ' + RELEASE.file;
   if (rec) {
     $('recTitle').innerHTML = 'Download ' + nt('DRS') + ': all systems in one zip';
@@ -359,7 +359,7 @@ var RELEASE = {
   function paint() {
     $('recBtn').href = RELEASE.url;
     $('recBtn').setAttribute('download', RELEASE.file.split('/').pop());
-    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + (RELEASE.date ? ' · zip ' + RELEASE.date : '') + (RELEASE.exeDate ? ' · exe ' + RELEASE.exeDate : '') + '</small>' : '');
+    $('recBtn').innerHTML = 'Download ' + nt(RELEASE.file.replace(/\.zip$/, '')) + (RELEASE.size ? ' <small style="opacity:.7">· ' + mb(RELEASE.size) + (RELEASE.date ? ' · ' + RELEASE.date : '') + '</small>' : '');
     $('recMeta').textContent = 'version ' + RELEASE.version + (RELEASE.date ? ' · ' + RELEASE.date : '') + ' · ' + RELEASE.file;
   }
 
