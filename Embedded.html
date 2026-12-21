@@ -159,6 +159,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
 .boards li{font:600 13px var(--mono);color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
 </style>
 <link rel="stylesheet" href="site.css?v=823ed131">
+<style>details.more{margin-top:14px}details.more>summary{cursor:pointer;display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-weight:600}details.more[open]>summary{margin-bottom:14px}</style>
 </head>
 <body>
 <header class="nav">
@@ -227,6 +228,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9)}
       <p class="eyebrow">How it works</p>
       <h2><span translate="no" class="notranslate">DRS</span> writes the <span translate="no" class="notranslate">Arduino</span> sketch for you</h2>
       <p class="sub">You do not write a protocol or a user-interface program. Draw the panel, and <span translate="no" class="notranslate">DRS</span> generates the board side from the same tags.</p>
+      <details class="more"><summary>Show details</summary>
       <div class="steps">
         <div class="card reveal"><h3>Draw the panel</h3><p>Add an <span translate="no" class="notranslate">LZ</span> client and its tags: <span translate="no" class="notranslate">Led</span>, <span translate="no" class="notranslate">Button</span>, <span translate="no" class="notranslate">Analog</span>. Link a switch, a button and a dial to them.</p></div>
         <div class="card reveal"><h3>Generate the sketch</h3><p>Choose <b>Generate Arduino Server</b> on the client. <span translate="no" class="notranslate">DRS</span> writes the <span translate="no" class="notranslate">.ino</span> file that answers those tags, for a serial port, <span translate="no" class="notranslate">Ethernet</span>, <span translate="no" class="notranslate">WiFi</span> or <span translate="no" class="notranslate">Bluetooth</span>.</p></div>
@@ -257,6 +259,7 @@ void loop() {
         <a class="btn ghost" href="examples/LZClient1.ino" download>Sketch (.ino)</a>
         <a class="btn ghost" href="Tutorial-ESP32.html">Step-by-step tutorial</a>
       </div>
+      </details>
     </div>
   </section>
 
@@ -324,12 +327,14 @@ void loop() {
       <p class="eyebrow">Gateway</p>
       <h2>Put <span translate="no" class="notranslate">DRS</span> between your devices and the outside</h2>
       <p class="sub">Zigbee coordinators and your own boards already speak <span translate="no" class="notranslate">MQTT</span>. Connect them straight to the <span translate="no" class="notranslate">DRS</span> <span translate="no" class="notranslate">MQTT</span> server, and open the data to the web and to other systems from the same place, as a gateway you set up in minutes instead of a separate service to deploy.</p>
+      <details class="more"><summary>Show details</summary>
       <div class="notes" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
         <div class="card reveal"><h3><span translate="no" class="notranslate">MQTT</span> to <span translate="no" class="notranslate">REST</span> and the web</h3><p>What a <span translate="no" class="notranslate">Zigbee</span> coordinator or a board publishes to the <span translate="no" class="notranslate">MQTT</span> server is also offered as <span translate="no" class="notranslate">REST</span> endpoints and web pages, so a browser, an app or an <span translate="no" class="notranslate">ERP</span> can read it without speaking <span translate="no" class="notranslate">MQTT</span>. A web request can publish back to a topic.</p></div>
         <div class="card reveal"><h3>Test over <span translate="no" class="notranslate">HTTP</span></h3><p>Test a board that sits on a serial port from a browser or a script over plain <span translate="no" class="notranslate">HTTP</span>: <span translate="no" class="notranslate">DRS</span> takes the request, asks the board on the serial port and returns the answer.</p></div>
         <div class="card reveal"><h3>Any port to any port</h3><p>Open a project, drop a serial port and a <span translate="no" class="notranslate">TCP</span> connection and link them: the bridge is ready, and a board on a serial port is reachable over the network. Every protocol runs full duplex, so data flows both ways at once. Bluetooth to serial, Bluetooth to <span translate="no" class="notranslate">TCP</span>, <span translate="no" class="notranslate">TCP</span> through Bluetooth to another Bluetooth device or a printer: link any two and it works, and the combinations run into the hundreds. A board on Bluetooth or WiFi can also reach an SMS server: run <span translate="no" class="notranslate">DRS</span> on an <span translate="no" class="notranslate">Android</span> phone and its SIM sends and receives the messages. Serial, <span translate="no" class="notranslate">TCP</span>, <span translate="no" class="notranslate">UDP</span>, <span translate="no" class="notranslate">HTTP</span>, <span translate="no" class="notranslate">MQTT</span>, <span translate="no" class="notranslate">Bluetooth</span> and <span translate="no" class="notranslate">Modbus</span> can be joined in any combination, and one input can feed many outputs at once. Read a serial port once and send what arrives to an <span translate="no" class="notranslate">MQTT</span> topic, an <span translate="no" class="notranslate">HTTP</span> service, a <span translate="no" class="notranslate">TCP</span> peer, a database and a file together, and the other way round.</p></div>
         <div class="card reveal"><h3>Your rules in the middle</h3><p>Your own blocks and scripts decide what is forwarded, converted or answered, and the user manager guards who may reach it.</p></div>
       </div>
+      </details>
     </div>
   </section>
 
@@ -338,6 +343,7 @@ void loop() {
       <p class="eyebrow">Data</p>
       <h2>One hub for all your boards</h2>
       <p class="sub">Every board, one place: collect, keep, show, print and pass on.</p>
+      <details class="more"><summary>Show details</summary>
       <div class="steps">
         <div class="card reveal"><h3>Collect over <span translate="no" class="notranslate">REST</span></h3><p>Every microcontroller posts its readings to <span translate="no" class="notranslate">DRS</span> over plain <span translate="no" class="notranslate">HTTP</span>. <span translate="no" class="notranslate">DRS</span> acts as the database service for all of them.</p></div>
         <div class="card reveal"><h3>Store</h3><p>Into <span translate="no" class="notranslate">PostgreSQL</span>, <span translate="no" class="notranslate">MySQL</span>, <span translate="no" class="notranslate">SQL Server</span>, <span translate="no" class="notranslate">Firebird</span> or a <span translate="no" class="notranslate">CSV</span> file.</p></div>
@@ -346,6 +352,7 @@ void loop() {
         <div class="card reveal"><h3>Serve to your users</h3><p>Show a report to the people on your network from the built-in web server.</p></div>
         <div class="card reveal"><h3>Offer to your <span translate="no" class="notranslate">ERP</span></h3><p>Pass <span translate="no" class="notranslate">PLC</span> or board values to an <span translate="no" class="notranslate">ERP</span> or any other system through <span translate="no" class="notranslate">REST</span> endpoints.</p></div>
       </div>
+      </details>
     </div>
   </section>
 
