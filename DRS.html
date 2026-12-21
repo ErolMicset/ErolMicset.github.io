@@ -382,7 +382,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       <a class="btn ghost" href="Embedded.html">For embedded developers</a>
     </div>
     <p class="meta">Offline-first · No cloud account · No runtime to install</p>
-    <p class="meta"><b>Beta release.</b> <span translate="no" class="notranslate">DRS</span> is still being tested, so something may not work as you expect and behaviour may change in later versions.</p>
+    <p class="meta"><b>Beta.</b> Still in test → things may change.</p>
 
     <div class="stats">
       <div><b>90</b><span>components in the toolbox</span></div>
@@ -394,7 +394,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div class="overview">
       <img src="images/drs/ide-overview1.png" alt="The DRS Designer with numbered callouts: recent projects and file commands on the left; the project tab, run button and editing toolbar at the top; a panel canvas in the middle holding a drawing, a circular gauge with its number animation and a message list; the object tree, find, messages, properties, links and references on the right." width="1145" height="725">
     </div>
-    <p class="shotcap" style="max-width:1180px;margin-left:auto;margin-right:auto">One window: toolbox, canvas, object tree, messages and the property editor — no separate code project, no build step.</p>
+    <p class="shotcap" style="max-width:1180px;margin-left:auto;margin-right:auto">1 window: toolbox · canvas · tree · messages · properties. No code project · no build.</p>
     <ol class="legend" aria-label="What the numbers in the picture show">
       <li><b>1</b><span><strong>Open project.</strong> The file you are working on; the tab tells you which one.</span></li>
       <li><b>2</b><span><strong>Run.</strong> Starts the panel right here, exactly as the <span translate="no" class="notranslate">Runner</span> will run it.</span></li>
@@ -402,18 +402,18 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       <li><b>4</b><span><strong>Up · Down.</strong> Moves the selected object one step in the object order.</span></li>
       <li><b>5</b><span><strong>Objects.</strong> Every object in the project as a tree — what sits inside what.</span></li>
       <li><b>6</b><span><strong>Find.</strong> Locate any object by name, even in a large project.</span></li>
-      <li><b>7</b><span><strong>Selected object.</strong> Click it in the tree or on the canvas — both select the same thing, with a short summary beside its name.</span></li>
+      <li><b>7</b><span><strong>Selected object.</strong> Tree = canvas selection · summary beside the name.</span></li>
       <li><b>8</b><span><strong>Messages.</strong> What happened while designing or running, ready to copy.</span></li>
       <li><b>9</b><span><strong>Properties.</strong> Everything about the selected object, changed in place.</span></li>
       <li><b>10</b><span><strong>Links.</strong> Which values this object follows or feeds.</span></li>
       <li><b>11</b><span><strong>On References.</strong> Who else points at this object — check before you delete or rename.</span></li>
-      <li><b>12</b><span><strong>Property search and editors.</strong> Type a few letters to find a property; the “…” button opens its own editor for colours, shapes and files.</span></li>
+      <li><b>12</b><span><strong>Property search and editors.</strong> Type → find · "…" → colour / shape / file editor.</span></li>
       <li><b>13</b><span><strong>Message manager.</strong> The alarm and message list, placed on the panel like any other component.</span></li>
       <li><b>14</b><span><strong>Messages on the panel.</strong> Each row an alarm, a warning, a notice or an event, coloured by kind.</span></li>
       <li><b>15</b><span><strong>Recent projects.</strong> The projects you worked on lately, one click away.</span></li>
       <li><b>16</b><span><strong>File.</strong> New, open, save, reload, import and export objects, add a page.</span></li>
       <li><b>17</b><span><strong>A drawing on the canvas.</strong> Shapes, text and effects are components like any other.</span></li>
-      <li><b>18</b><span><strong>Selected component.</strong> A circular gauge with its handles on the canvas; the same object is highlighted in the tree.</span></li>
+      <li><b>18</b><span><strong>Selected component.</strong> Gauge + handles · highlighted in the tree.</span></li>
       <li><b>19</b><span><strong>Number animation.</strong> A child of the gauge: it shows the value as a number and animates it as it changes.</span></li>
     </ol>
   </div>
@@ -424,7 +424,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">How it fits together</p>
     <h2>One project file. Two programs. Three targets.</h2>
-    <p class="sub">There is no build step and no code generation. The <span translate="no" class="notranslate">Designer</span> writes a <code translate="no" class="notranslate">.drs</code> file; the <span translate="no" class="notranslate">Runner</span> opens exactly that file and executes it. Both are the same application core, so what you see while designing is what runs.</p>
+    <p class="sub">No build · no code generation. <span translate="no" class="notranslate">Designer</span> → <code translate="no" class="notranslate">.drs</code> → <span translate="no" class="notranslate">Runner</span> runs it. Same core → what you design = what runs.</p>
 
     <div class="plate">
       <svg viewBox="0 0 1200 424" role="img" aria-label="Schematic: the Designer saves a .drs project file which the Runner executes on Windows, Linux and Android, while talking to PLCs, databases, printers and client applications.">
@@ -542,15 +542,15 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div class="grid g3" style="margin-top:28px">
       <div class="card">
         <h3 style="margin:0 0 8px;font-size:17px">Containers hold tags</h3>
-        <p style="margin:0;color:var(--muted);font-size:15px">A <span translate="no" class="notranslate">Modbus</span> client, an <span translate="no" class="notranslate">S7</span> client, an <span translate="no" class="notranslate">OPC UA</span> client, an <span translate="no" class="notranslate">MQTT</span> client or a query is a <em>container</em>. Its tags are added from its own menu, and a compatibility rule keeps the wrong child out. The address map lives with the device that owns it.</p>
+        <p style="margin:0;color:var(--muted);font-size:15px"><span translate="no" class="notranslate">Modbus</span> · <span translate="no" class="notranslate">S7</span> · <span translate="no" class="notranslate">OPC UA</span> · <span translate="no" class="notranslate">MQTT</span> client · query = <em>container</em>. Tags from its menu · wrong child blocked · address map stays with the device.</p>
       </div>
       <div class="card">
         <h3 style="margin:0 0 8px;font-size:17px">One value model</h3>
-        <p style="margin:0;color:var(--muted);font-size:15px">Serial, <span translate="no" class="notranslate">TCP</span>, <span translate="no" class="notranslate">UDP</span>, <span translate="no" class="notranslate">HTTP</span> and Bluetooth all expose the same <code translate="no" class="notranslate">Value</code>. Swap the transport under a protocol without touching the screen above it.</p>
+        <p style="margin:0;color:var(--muted);font-size:15px">Serial · <span translate="no" class="notranslate">TCP</span> · <span translate="no" class="notranslate">UDP</span> · <span translate="no" class="notranslate">HTTP</span> · Bluetooth → same <code translate="no" class="notranslate">Value</code>. Swap transport → screen unchanged.</p>
       </div>
       <div class="card">
         <h3 style="margin:0 0 8px;font-size:17px">Import, don't type</h3>
-        <p style="margin:0;color:var(--muted);font-size:15px">Tag Import Sets build a whole <span translate="no" class="notranslate">Modbus</span> or <span translate="no" class="notranslate">S7</span> address map from templates, and an <span translate="no" class="notranslate">OPC UA</span> client browses the server and imports the nodes you tick. Then the <span translate="no" class="notranslate">Link Wizard</span> lays out a label and an edit for every tag in one step.</p>
+        <p style="margin:0;color:var(--muted);font-size:15px">Tag Import Sets → <span translate="no" class="notranslate">Modbus</span> / <span translate="no" class="notranslate">S7</span> map from templates · <span translate="no" class="notranslate">OPC UA</span> browse → tick → import · <span translate="no" class="notranslate">Link Wizard</span> → label + edit per tag.</p>
       </div>
     </div>
   </div>
@@ -561,14 +561,14 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">The studio</p>
     <h2>Every tool in one window</h2>
-    <p class="sub">Drag a component in from the tree, set it in the inspector, wire its behaviour in the block editor, pick the method from a searchable list. Nothing here is a plug-in you have to find first.</p>
+    <p class="sub">Tree → drag · inspector → set · block editor → wire · method → pick from list. No plug-ins.</p>
 
     <div class="grid g2">
       <figure class="card">
         <img src="images/drs/ide-toolbox.png" alt="The component toolbox tree with the Instruments category expanded, showing Led, Gauge Linear, Gauge Circular, Barcode 1D and 2D, Dot Matrix Text, Digital Number, Protocol Dump, Scope, Line, Area, Bar and Pie charts, Chart Panel, Path Pipe and Path Track, followed by the Communication category." loading="lazy">
         <figcaption>
           <b>Toolbox — 90 entries in 14 categories</b>
-          <span>Every component carries its own icon and drops straight onto the canvas. The same list backs the right-click “Add Component” menu.</span>
+          <span>Own icon · drop on canvas · same list in right-click "Add Component".</span>
         </figcaption>
       </figure>
 
@@ -576,7 +576,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         <img src="images/drs/ide-property-editor.png" alt="The property editor showing a Button's properties: Align, an expanded Brush with Color1 and Color2 colour swatches, Data, Enabled, Focus, Font, Hint, HitTest, Name, Path, Pen, Position, RotationAngle and Size." loading="lazy">
         <figcaption>
           <b>Property editor — nested, searchable, live</b>
-          <span>Composite properties expand in place. Colours, paths and files get their own editors behind the “…” button, and every write goes through one undo-aware door.</span>
+          <span>Composite → expand in place · "…" → colour / path / file · every write → 1 undo door.</span>
         </figcaption>
       </figure>
 
@@ -584,7 +584,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         <img src="images/drs/ide-block-editor.png" alt="The component search popup listing Area Chart, Arrow, Bar Chart, Barcode 1D and 2D, Blink and Bluetooth ports, beside a rung block containing the statements LValue1 = 0, LValue1.V = ( LValue1.V + 1 ), a remark line, and DText1.Text = ( LValue1.V )." loading="lazy">
         <figcaption>
           <b>Block editor — logic you can read</b>
-          <span>Assignments, brackets, operators, remarks and method calls as chips on a rung. Each element offers only what may legally go inside it.</span>
+          <span>Assign · bracket · operator · remark · call = chips on a rung. Only legal content offered.</span>
         </figcaption>
       </figure>
 
@@ -592,7 +592,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         <img src="images/drs/ide-method-picker.png" alt="The Select Method dialog: a tree of Button1 with its Brush sub-object exposing SetColor1 and SetColor2 taking a hex string, plus Pen, DText1 and several Label objects. The status line reads nine objects, forty-seven methods." loading="lazy">
         <figcaption>
           <b>Method picker — signatures, not guesswork</b>
-          <span>Pick a target, see its real methods with parameter names and types. Argument placeholders are generated for you, so a call is filled in rather than typed from memory.</span>
+          <span>Target → real methods + parameter names/types → placeholders filled for you.</span>
         </figcaption>
       </figure>
     </div>
@@ -604,7 +604,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Logic</p>
     <h2>Three ways to say what should happen</h2>
-    <p class="sub">They are not alternatives you pick once. They live in the same scheme, reach the same objects by name, and call each other freely.</p>
+    <p class="sub">Not either/or: same scheme · same objects by name · call each other.</p>
     <details class="more"><summary>Show details</summary>
 
     <div class="grid g3">
@@ -670,11 +670,11 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       <div class="sc-body">
         <figure class="panel" id="sc-links-EditLabelLink1">
           <div class="stage light"><img src="images/drs/edit-label-link-1.png" alt="A link between two objects. Numbered frames mark the two ends of one link: the object that gives the value and the object that receives it. The link row sits between them." width="438" height="72" loading="lazy"></div>
-          <figcaption><b>A link between two objects</b><span>Numbered frames mark the two ends of one link: the object that gives the value and the object that receives it. The link row sits between them.</span></figcaption>
+          <figcaption><b>A link between two objects</b></figcaption>
         </figure>
         <figure class="panel" id="sc-links-Edit2LabelLink1">
           <div class="stage light"><img src="images/drs/edit2-label-link-1.png" alt="A target that follows two sources. The same idea with a calculation: Label1 receives Edit1 plus Edit2, and every end of the link has its own numbered frame." width="534" height="128" loading="lazy"></div>
-          <figcaption><b>A target that follows two sources</b><span>The same idea with a calculation: Label1 receives Edit1 plus Edit2, and every end of the link has its own numbered frame.</span></figcaption>
+          <figcaption><b>A target that follows two sources</b></figcaption>
         </figure>
       </div>
     </div>
@@ -711,7 +711,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Operations</p>
     <h2>Ready for the shift, not just the demo</h2>
-    <p class="sub">A screen that shows values is the easy half. The other half is what a plant needs every day: alarms someone answers, people who may only touch their part, a record of every change, and the history behind a problem. All four are components you drop into the project — no second product, no extra server.</p>
+    <p class="sub">Showing values = half. Other half: alarms · user rights · change record · history. All = components. No second product · no extra server.</p>
     <details class="more"><summary>Show details</summary>
 
     <div class="grid g2">
@@ -898,11 +898,11 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Components</p>
     <h2>90 components, drawn and ready</h2>
-    <p class="sub">Every item below is a real entry in the toolbox — drop it on the canvas, set its properties, and it works. Nothing to fetch, nothing to wrap, no package manager involved.</p>
+    <p class="sub">Each = real toolbox entry → drop · set · works. No fetch · no package manager.</p>
 
     <div class="card" style="margin-bottom:22px">
       <div class="galhead"><h3>Instruments</h3><span class="n">17</span></div>
-      <p class="galdesc">Readouts for the plant floor. Gauges, charts and displays are value-driven: point them at a tag and they follow it. The <span translate="no" class="notranslate">Trend Chart</span> looks back instead — at the history of those same values.</p>
+      <p class="galdesc">Plant readouts. Gauge · chart · display → point at a tag → follows. <span translate="no" class="notranslate">Trend Chart</span> → history.</p>
       <div class="tiles">
 
         <div class="tile">
@@ -1229,7 +1229,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div class="grid g2">
       <div class="card">
         <div class="galhead"><h3>Edits</h3><span class="n">9</span></div>
-        <p class="galdesc">Everything the operator touches. Each edit carries a typed value — string, number or date — so a keypad entry lands in a tag already converted.</p>
+        <p class="galdesc">Operator inputs. Typed value (string · number · date) → tag already converted.</p>
         <div class="tiles">
           <div class="tile">
             <svg viewBox="0 0 120 72" aria-hidden="true">
@@ -1283,7 +1283,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
 
       <div class="card">
         <div class="galhead"><h3>Shapes, Effects, Controls, Timers, <span translate="no" class="notranslate">SVG</span></h3><span class="n">17</span></div>
-        <p class="galdesc">The drawing and framing layer. Shapes take any outline; effects attach to any parent. Bring in a ready-made drawing — a tank, a valve, a whole plant layout — and it fills its box cleanly; then make its parts move: a fan turns on its hub, a tank fills to the level, a valve changes colour, and a click on a part tells the project which one was picked. <span translate="no" class="notranslate">Scheme Call</span> opens another project in its own window, hands it parameters and gets the result back as an event.</p>
+        <p class="galdesc">Drawing + framing. Any outline · effects on any parent. Drawing (tank · valve · plant) → fan turns · tank fills · valve recolours · click → part name. <span translate="no" class="notranslate">Scheme Call</span> → other project + parameters → result event.</p>
         <div class="tiles">
           <div class="tile">
             <svg viewBox="0 0 120 72" aria-hidden="true">
@@ -1351,14 +1351,14 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div class="grid g2" style="margin-top:20px">
       <div class="card">
         <div class="galhead"><h3>Script &amp; logic</h3><span class="n">7</span></div>
-        <p class="galdesc">Script, Rung Block and the <span translate="no" class="notranslate">Utils Library</span> stand on the scheme as named objects. Dll Loader brings the functions of your own compiled library into blocks and scripts. The three Link components run without a scan — they react to a property changing.</p>
+        <p class="galdesc">Script · Rung Block · <span translate="no" class="notranslate">Utils Library</span> = named objects. Dll Loader → your functions in blocks + scripts. 3 Link components → react on change, no scan.</p>
         <ul class="names" style="margin-top:8px">
           <li>Script</li><li>Rung Block</li><li><span translate="no" class="notranslate">Utils Library</span></li><li>Dll Loader</li><li>Link Property</li><li>Equal Property</li><li>Equal Property IIf</li>
         </ul>
       </div>
       <div class="card">
         <div class="galhead"><h3>Tools, Database, Reports, Inlines</h3><span class="n">13</span></div>
-        <p class="galdesc">Msg Manager runs the alarms, User Manager decides who may do what, and Change Logger keeps the record of who did it. Recipes carry live pointers to any value on the scheme. Database fields flash as they are read and written while you test, so you can watch the data move.</p>
+        <p class="galdesc">Msg Manager → alarms · User Manager → rights · Change Logger → who did it · Recipes → live pointers · DB fields flash on read/write.</p>
         <ul class="names" style="margin-top:8px">
           <li>Msg Manager</li><li>User Manager</li><li>Change Logger</li><li>Recipes</li><li>Json Format</li><li>Text Logger</li>
           <li>Database</li><li>Query</li><li>Db Tag</li><li>Db Param</li><li>Csv Table</li><li>Report</li><li><span translate="no" class="notranslate">Event Command</span></li>
@@ -1373,7 +1373,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Connectivity</p>
     <h2>Down to the register, up to the browser</h2>
-    <p class="sub">Twenty-seven of the 90 components are connectivity. <span translate="no" class="notranslate">DRS</span> is a client to your plant and, at the same moment, a server to whoever needs the data next.</p>
+    <p class="sub">27 / 90 components = connectivity. <span translate="no" class="notranslate">DRS</span> = client to the plant + server to the next system, at once.</p>
     <details class="more"><summary>Show details</summary>
 
     <div class="plate" style="margin-bottom:30px">
@@ -1568,7 +1568,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </figure>
         <figure class="panel" id="sc-connect-bt-classic">
           <div class="stage"><img src="images/drs/bt-classic.png" alt="Classic Bluetooth in two rungs. A Classic Bluetooth port, an edit with a Send button and a Received label. One rung writes the edit to the port; another shows what arrives." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>Classic Bluetooth in two rungs</b><span>A Classic Bluetooth port, an edit with a Send button and a Received label. One rung writes the edit to the port; another shows what arrives.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <figcaption><b>Classic Bluetooth in two rungs</b><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-connect-bt-le">
           <div class="stage"><img src="images/drs/bt-le.png" alt="Bluetooth Low Energy. The same two rungs with a BLE port: send the edit text, show what comes back. Nothing but the port changes." width="943" height="636" loading="lazy"></div>
@@ -1657,7 +1657,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Data &amp; reports</p>
     <h2>Log it, query it, print it</h2>
-    <p class="sub">A panel that cannot produce a shift report is half a panel. <span translate="no" class="notranslate">DRS</span> carries its own database clients and a banded report designer, so the paperwork lives in the same project as the screen.</p>
+    <p class="sub">Shift report in the same project: own DB clients + banded report designer.</p>
     <details class="more"><summary>Show details</summary>
 
     <div class="split">
@@ -1707,7 +1707,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </figure>
         <figure class="panel" id="sc-data-db-grid">
           <div class="stage"><img src="images/drs/db-grid.png" alt="A grid that follows the table. Two edits and a banded grid are tied to the same table. The grid repeats its band for every record and moves with Prior and Next." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>A grid that follows the table</b><span>Two edits and a banded grid are tied to the same table. The grid repeats its band for every record and moves with Prior and Next.</span><a href="DRSGallery.html#Data">More data pictures in the gallery</a></figcaption>
+          <figcaption><b>A grid that follows the table</b><a href="DRSGallery.html#Data">More data pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-data-report-csv">
           <div class="stage"><img src="images/drs/report-csv.png" alt="A report on a CSV table. A data band over a CSV table prints each record as a line of text with its fields. The report is drawn on the same canvas as the rest of the panel." width="943" height="636" loading="lazy"></div>
@@ -1715,7 +1715,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </figure>
         <figure class="panel" id="sc-data-trend-text">
           <div class="stage"><img src="images/drs/trend-text.png" alt="A trend from a text file. Start and end days, Zoom In, Zoom Out, Zoom All and Zoom Ignore buttons, Prior, Next and Now paging, and a time axis that names the day under it. The history comes from a CSV table." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>A trend from a text file</b><span>Start and end days, Zoom In, Zoom Out, Zoom All and Zoom Ignore buttons, Prior, Next and Now paging, and a time axis that names the day under it. The history comes from a <span translate="no" class="notranslate">CSV</span> table.</span><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
+          <figcaption><b>A trend from a text file</b><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-data-printer">
           <div class="stage"><img src="images/drs/printer.png" alt="Receipts and labels. A printer component with text, a barcode and a QR code on a label, a Print button and a Preview HTML button. The printer here is a Bluetooth one." width="1080" height="696" loading="lazy"></div>
@@ -1737,7 +1737,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Platforms</p>
     <h2>Design once, run where you need it</h2>
-    <p class="sub">The <span translate="no" class="notranslate">Designer</span> runs on desktop. The <span translate="no" class="notranslate">Runner</span> goes further — the same project file opens on a workstation, a panel PC or a tablet. A browser can still watch and drive a running panel through the <span translate="no" class="notranslate">Remote Control</span> server.</p>
+    <p class="sub"><span translate="no" class="notranslate">Designer</span> → desktop. <span translate="no" class="notranslate">Runner</span> → workstation · panel PC · tablet. Browser → watch + drive via <span translate="no" class="notranslate">Remote Control</span>.</p>
     <div class="grid g3 plat">
       <div class="card">
         <svg viewBox="0 0 64 64" width="46" height="46" style="margin:0 auto 12px;display:block" aria-hidden="true">
@@ -1773,7 +1773,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       </div>
     </div>
     <div class="plate" style="margin:30px 0 0">
-  <div class="flow" data-flow="remote"><p class="flowtext">A browser opens the address of the running panel. The <span translate="no" class="notranslate">Remote Control</span> server sends the picture of the screen, cutting out only the parts that changed, as <span translate="no" class="notranslate">WebP</span> or <span translate="no" class="notranslate">PNG</span> pictures. The browser confirms each picture before the next one. Clicks and keys travel back and act like local input.</p></div>
+  <div class="flow" data-flow="remote"><p class="flowtext">Browser → panel address → <span translate="no" class="notranslate">Remote Control</span> sends changed parts (<span translate="no" class="notranslate">WebP</span> / <span translate="no" class="notranslate">PNG</span>) → browser confirms → next. Clicks + keys → back as local input.</p></div>
   <p class="pcap">Figure 9 &mdash; a browser driving a running panel.</p>
 </div>  </div>
 </section>
@@ -1784,20 +1784,20 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <div>
       <p class="eyebrow">Under the hood</p>
       <h2>Built to stay yours</h2>
-      <p class="sub" style="margin-bottom:22px">Industrial software outlives the fashions it was written in. <span translate="no" class="notranslate">DRS</span> is engineered so a panel you build today still opens, still runs and still prints in ten years.</p>
-      <p style="color:var(--muted);margin:0">No account to lose, no subscription to lapse, no service to be discontinued. A folder, an executable and your project file.</p>
+      <p class="sub" style="margin-bottom:22px">Build today → opens · runs · prints in 10 years.</p>
+      <p style="color:var(--muted);margin:0">No account · no subscription · no service to end. Folder + exe + project file.</p>
     </div>
     <div>
       <ul class="checks">
-        <li><span><b>Completely <span class="free">free</span>, built for education.</b> <span translate="no" class="notranslate">DRS</span> costs nothing and is meant to be learned from: a project that supports teaching and learning industrial automation, not a product sold by the seat.</span></li>
-        <li><span><b>Nothing borrowed that can be taken away.</b> Everything <span translate="no" class="notranslate">DRS</span> needs travels with it. No download to disappear, no version drift, no licence surprise.</span></li>
-        <li><span><b>Offline-first.</b> No account, no telemetry, no licence server. Nothing phones home, and nothing stops working when the network does.</span></li>
-        <li><span><b>One file to deploy.</b> The <span translate="no" class="notranslate">Runner</span> publishes as a single self-contained executable — copy it to the panel PC and start it.</span></li>
-        <li><span><b>One codebase, three targets.</b> <span translate="no" class="notranslate">Windows</span>, <span translate="no" class="notranslate">Linux</span> and <span translate="no" class="notranslate">Android</span> builds share the same component source, so a fix lands everywhere at once.</span></li>
-        <li><span><b>Smooth on small hardware.</b> Panels draw directly on the screen, not inside a hidden browser, so they stay responsive on a modest panel PC.</span></li>
-        <li><span><b>Measured, not guessed.</b> A rung loop of 100,000 iterations writing a live value runs in about 130&nbsp;ms in the <span translate="no" class="notranslate">Runner</span>, down from 700&nbsp;ms and with a quarter of the memory. Every optimisation is timed before it is kept.</span></li>
-        <li><span><b>Every project is sealed.</b> The <span translate="no" class="notranslate">Designer</span>, a test run and a called project each keep their own state, so stopping or failing one never touches another.</span></li>
-        <li><span><b>Old projects keep opening.</b> The project format tolerates components and properties that have moved on — a scheme saved a year ago still loads.</span></li>
+        <li><span><b>Completely <span class="free">free</span> · for education.</b> Learn automation with it · not sold per seat.</span></li>
+        <li><span><b>Nothing borrowed.</b> All it needs travels with it · no version drift · no licence surprise.</span></li>
+        <li><span><b>Offline-first.</b> No account · no telemetry · no licence server.</span></li>
+        <li><span><b>One file to deploy.</b> <span translate="no" class="notranslate">Runner</span> = 1 exe → copy → start.</span></li>
+        <li><span><b>1 codebase → 3 targets.</b> <span translate="no" class="notranslate">Windows</span> · <span translate="no" class="notranslate">Linux</span> · <span translate="no" class="notranslate">Android</span> · 1 fix → everywhere.</span></li>
+        <li><span><b>Smooth on small hardware.</b> Draws directly · no hidden browser.</span></li>
+        <li><span><b>Measured.</b> 100,000-step rung loop ≈ 130&nbsp;ms (was 700&nbsp;ms) · ¼ memory.</span></li>
+        <li><span><b>Sealed projects.</b> <span translate="no" class="notranslate">Designer</span> · test run · called project → own state · one fails → others safe.</span></li>
+        <li><span><b>Old projects open.</b> Moved components / properties tolerated.</span></li>
       </ul>
     </div>
   </div>
@@ -1808,7 +1808,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Gallery</p>
     <h2>See it at work</h2>
-    <p class="sub">Screenshots from real projects, shown at their real size. Pick a topic, pick a project, click the picture to look at every pixel. New ones are added as <span translate="no" class="notranslate">DRS</span> grows.</p>
+    <p class="sub">Real projects · real size. Topic → project → click → every pixel.</p>
     <div class="showcase" id="sc-work">
       <ul class="sc-groups" aria-label="Topic">
         <li><button type="button" data-group="inst" aria-pressed="false">Instruments<span>7</span></button></li>
@@ -1837,23 +1837,23 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
       <div class="sc-body">
         <figure class="panel" id="sc-work-gauges">
           <div class="stage"><img src="images/drs/gauges.png" alt="Gauges that look like instruments. A linear gauge bent into a pipe shape and a round dial, both following a live value. Shape, colours and scale are yours to set." width="1168" height="745" loading="lazy"></div>
-          <figcaption><b>Gauges that look like instruments</b><span>A linear gauge bent into a pipe shape and a round dial, both following a live value. Shape, colours and scale are yours to set.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>Gauges that look like instruments</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-charts">
           <div class="stage"><img src="images/drs/charts.png" alt="Area, line, bar and pie charts. Every point is a tag with its own value and colour. Change a value and the chart follows at once." width="1168" height="745" loading="lazy"></div>
-          <figcaption><b>Area, line, bar and pie charts</b><span>Every point is a tag with its own value and colour. Change a value and the chart follows at once.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>Area, line, bar and pie charts</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-path-simple">
           <div class="stage"><img src="images/drs/path-simple.png" alt="Pipes, valves and tanks as paths. Pipe runs, tees, valves and tank shapes drawn as ordinary paths with a shadow effect. Each one can be filled, tracked or recoloured by a value." width="1039" height="696" loading="lazy"></div>
-          <figcaption><b>Pipes, valves and tanks as paths</b><span>Pipe runs, tees, valves and tank shapes drawn as ordinary paths with a shadow effect. Each one can be filled, tracked or recoloured by a value.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>Pipes, valves and tanks as paths</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-path-pipe">
           <div class="stage"><img src="images/drs/path-pipe.png" alt="A pipe that fills along any outline. Draw any shape and the fill runs along it — here the edge of a star fills to the percentage typed into the edit beside it." width="1047" height="764" loading="lazy"></div>
-          <figcaption><b>A pipe that fills along any outline</b><span>Draw any shape and the fill runs along it — here the edge of a star fills to the percentage typed into the edit beside it.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>A pipe that fills along any outline</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-path-track">
           <div class="stage"><img src="images/drs/path-track.png" alt="Objects that travel along a path. A marker moves around the star's outline as the percentage changes — a conveyor, a lift or a tank level, drawn the way it really runs." width="1047" height="764" loading="lazy"></div>
-          <figcaption><b>Objects that travel along a path</b><span>A marker moves around the star's outline as the percentage changes — a conveyor, a lift or a tank level, drawn the way it really runs.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>Objects that travel along a path</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-svg-features">
           <div class="stage"><img src="images/drs/svg-features.png" alt="SVG artwork that reacts. A drawn tank, valve, fan and status light made from SVG, with a NORMAL lamp and a percentage label. An edit and two tags drive the level and the text." width="943" height="636" loading="lazy"></div>
@@ -1861,35 +1861,35 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </figure>
         <figure class="panel" id="sc-work-scope">
           <div class="stage"><img src="images/drs/scope.png" alt="A five-channel scope. A black scope face with a green grid, a time axis in milliseconds and five coloured channel markers, each ready to be wired to a tag." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>A five-channel scope</b><span>A black scope face with a green grid, a time axis in milliseconds and five coloured channel markers, each ready to be wired to a tag.</span><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
+          <figcaption><b>A five-channel scope</b><a href="DRSGallery.html#Instruments">More ınstruments pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-ip-camera">
           <div class="stage"><img src="images/drs/ip-camera.png" alt="Four cameras on one panel. A phone camera over Wi-Fi, a stream camera and two network cameras side by side. The pictures appear when the panel runs, and each camera reconnects on its own after a drop." width="1322" height="696" loading="lazy"></div>
-          <figcaption><b>Four cameras on one panel</b><span>A phone camera over Wi-Fi, a stream camera and two network cameras side by side. The pictures appear when the panel runs, and each camera reconnects on its own after a drop.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <figcaption><b>Four cameras on one panel</b><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-http-report">
           <div class="stage"><img src="images/drs/http-report.png" alt="The report, straight to a browser. The panel serves its own report as a web page: open the address in any browser and the report arrives with its live gauge — no separate web server." width="1168" height="745" loading="lazy"></div>
-          <figcaption><b>The report, straight to a browser</b><span>The panel serves its own report as a web page: open the address in any browser and the report arrives with its live gauge — no separate web server.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <figcaption><b>The report, straight to a browser</b><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-remote-control">
           <div class="stage"><img src="images/drs/remote-control.png" alt="Drive the panel from a browser. A Remote Control server with a Server Active lamp and a Web Client button. Open the address in any browser and the panel is on the screen, clicks included." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>Drive the panel from a browser</b><span>A <span translate="no" class="notranslate">Remote Control</span> server with a Server Active lamp and a Web Client button. Open the address in any browser and the panel is on the screen, clicks included.</span><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
+          <figcaption><b>Drive the panel from a browser</b><a href="DRSGallery.html#Connectivity">More connectivity pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-change-logger">
           <div class="stage"><img src="images/drs/change-logger.png" alt="Who changed what, and when. A Change Logger sits next to the Plant table. A setpoint edit, a speed slider and a pump check box are each tied to a tag; at run time every change you make is recorded." width="1080" height="696" loading="lazy"></div>
-          <figcaption><b>Who changed what, and when</b><span>A Change Logger sits next to the Plant table. A setpoint edit, a speed slider and a pump check box are each tied to a tag; at run time every change you make is recorded.</span><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
+          <figcaption><b>Who changed what, and when</b><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-user-access">
           <div class="stage"><img src="images/drs/user-access.png" alt="Users, groups and sub groups. A user list with three users, groups GR1 to GR3 and a sub group drawn as boxes with user pictures. Type a name and a password and press Test User to check the login." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>Users, groups and sub groups</b><span>A user list with three users, groups GR1 to GR3 and a sub group drawn as boxes with user pictures. Type a name and a password and press Test User to check the login.</span><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
+          <figcaption><b>Users, groups and sub groups</b><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-multi-language">
           <div class="stage"><img src="images/drs/multi-language.png" alt="One panel, three languages. English, Turkish and Bulgarian buttons switch the panel texts, including the alarm messages. Two alarms fire when the voltage passes 220 or the temperature passes 80." width="943" height="636" loading="lazy"></div>
-          <figcaption><b>One panel, three languages</b><span>English, Turkish and Bulgarian buttons switch the panel texts, including the alarm messages. Two alarms fire when the voltage passes 220 or the temperature passes 80.</span><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
+          <figcaption><b>One panel, three languages</b><a href="DRSGallery.html#Operations">More operations pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-dll-loader">
           <div class="stage"><img src="images/drs/dll-loader.png" alt="Your own library, in blocks and scripts. Functions from your own compiled library — Sum, Average, a counter — called from a rung block and from a script, with both results side by side." width="1168" height="745" loading="lazy"></div>
-          <figcaption><b>Your own library, in blocks and scripts</b><span>Functions from your own compiled library — Sum, Average, a counter — called from a rung block and from a script, with both results side by side.</span><a href="DRSGallery.html#Logic">More logic pictures in the gallery</a></figcaption>
+          <figcaption><b>Your own library, in blocks and scripts</b><a href="DRSGallery.html#Logic">More logic pictures in the gallery</a></figcaption>
         </figure>
         <figure class="panel" id="sc-work-sys-cmd">
           <div class="stage"><img src="images/drs/sys-cmd.png" alt="Run a system command from a rung. A CASE on the operating system name: on Windows the rung runs dir with its output shown in a label; the Linux branch is a block of its own." width="943" height="636" loading="lazy"></div>
@@ -1897,7 +1897,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
         </figure>
         <figure class="panel" id="sc-work-dialog">
           <div class="stage"><img src="images/drs/dialog.png" alt="Dialogs drawn like everything else. A button opens a dialog form with a frame, a title and a close button, all ordinary components. The object tree on the right shows each one." width="889" height="662" loading="lazy"></div>
-          <figcaption><b>Dialogs drawn like everything else</b><span>A button opens a dialog form with a frame, a title and a close button, all ordinary components. The object tree on the right shows each one.</span><a href="DRSGallery.html#Studio">More studio pictures in the gallery</a></figcaption>
+          <figcaption><b>Dialogs drawn like everything else</b><a href="DRSGallery.html#Studio">More studio pictures in the gallery</a></figcaption>
         </figure>
       </div>
     </div>
@@ -1912,9 +1912,9 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
     <h2>Where <span translate="no" class="notranslate">DRS</span> is heading</h2>
     <p class="sub"><span translate="no" class="notranslate">DRS</span> is under daily development. Here is the direction of travel.</p>
     <div class="grid g3">
-      <div class="card step"><b>NOW</b><h3 style="margin:0 0 8px">Studio and daily operation</h3><p style="margin:0;color:var(--muted)">The <span translate="no" class="notranslate">Designer</span>, the <span translate="no" class="notranslate">Runner</span> and the 90-component toolbox. Alarms, users and access, the change log and history trends. Plant connections, IP cameras, live drawings, databases and the report engine.</p></div>
-      <div class="card step"><b>NEXT</b><h3 style="margin:0 0 8px">First public builds</h3><p style="margin:0;color:var(--muted)">Downloadable <span translate="no" class="notranslate">Windows</span> and <span translate="no" class="notranslate">Linux</span> packages, the <span translate="no" class="notranslate">Android</span> runner, worked example projects and getting-started documentation. Built-in recording of history, and a ready alarm-history screen.</p></div>
-      <div class="card step"><b>LATER</b><h3 style="margin:0 0 8px">Faster to a finished panel</h3><p style="margin:0;color:var(--muted)">Describe the panel you need and let the studio build a first version for you. A browser view of a running project, a library of process symbols — tanks, valves, pumps, motors — and more camera formats.</p></div>
+      <div class="card step"><b>NOW</b><h3 style="margin:0 0 8px">Studio and daily operation</h3><p style="margin:0;color:var(--muted)"><span translate="no" class="notranslate">Designer</span> · <span translate="no" class="notranslate">Runner</span> · 90 components · alarms · users · change log · trends · plant links · cameras · drawings · DB · reports.</p></div>
+      <div class="card step"><b>NEXT</b><h3 style="margin:0 0 8px">First public builds</h3><p style="margin:0;color:var(--muted)"><span translate="no" class="notranslate">Windows</span> · <span translate="no" class="notranslate">Linux</span> · <span translate="no" class="notranslate">Android</span> packages · examples · getting started · history recording · alarm-history screen.</p></div>
+      <div class="card step"><b>LATER</b><h3 style="margin:0 0 8px">Faster to a finished panel</h3><p style="margin:0;color:var(--muted)">Describe → first version built · browser view · process symbols (tank · valve · pump · motor) · more camera formats.</p></div>
     </div>
   </div>
 </section>
@@ -1924,14 +1924,14 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap">
     <p class="eyebrow">Students, teachers, hobbyists</p>
     <h2><span class="free">Free</span> for learning, built with the people who use it</h2>
-    <p style="color:var(--muted);max-width:740px;margin:0 0 22px"><span translate="no" class="notranslate">DRS</span> costs nothing and asks for nothing: no account, no licence key, no licence server, no fee for a school project, a course or a thesis. It works offline, so it runs in a lab with no internet.</p>
+    <p style="color:var(--muted);max-width:740px;margin:0 0 22px"><span translate="no" class="notranslate">DRS</span>: no account · no key · no fee · school · course · thesis. Offline → lab OK.</p>
     <div class="grid g3">
-      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Students</h3><p style="margin:0;color:var(--muted);font-size:14.5px">See how a real panel talks to a real board. Build the control panel for your <span translate="no" class="notranslate">ESP32</span>, <span translate="no" class="notranslate">Arduino</span>, <span translate="no" class="notranslate">PIC</span> or <span translate="no" class="notranslate">Raspberry Pi</span> project instead of a serial monitor, and show it at the exam.</p></div>
-      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Teachers</h3><p style="margin:0;color:var(--muted);font-size:14.5px">Teach automation, <span translate="no" class="notranslate">IoT</span> and embedded courses with one <span class="free">free</span> tool. The same project file runs on <span translate="no" class="notranslate">Windows</span>, <span translate="no" class="notranslate">Linux</span> and <span translate="no" class="notranslate">Android</span>, and with <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a> every student can practise at home with no board.</p></div>
-      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Hobbyists</h3><p style="margin:0;color:var(--muted);font-size:14.5px">Give your workshop, greenhouse or home project a proper panel: buttons, dials, charts and alarms on a tablet or a screen next to it.</p></div>
+      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Students</h3><p style="margin:0;color:var(--muted);font-size:14.5px">Real panel ↔ <span translate="no" class="notranslate">ESP32</span> · <span translate="no" class="notranslate">Arduino</span> · <span translate="no" class="notranslate">PIC</span> · <span translate="no" class="notranslate">Raspberry Pi</span>. Panel instead of serial monitor → show it at the exam.</p></div>
+      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Teachers</h3><p style="margin:0;color:var(--muted);font-size:14.5px">Automation · <span translate="no" class="notranslate">IoT</span> · embedded → 1 <span class="free">free</span> tool · <span translate="no" class="notranslate">Windows</span> · <span translate="no" class="notranslate">Linux</span> · <span translate="no" class="notranslate">Android</span>. <a href="drQEmu.html"><span translate="no" class="notranslate">drQEmu</span></a> → practise at home, no board.</p></div>
+      <div class="card"><h3 style="margin:0 0 10px;font-size:17px">Hobbyists</h3><p style="margin:0;color:var(--muted);font-size:14.5px">Workshop · greenhouse · home → buttons · dials · charts · alarms on a tablet.</p></div>
     </div>
     <h3 style="margin:48px 0 8px;font-size:22px">Help us make it better</h3>
-    <p style="color:var(--muted);max-width:740px;margin:0 0 22px"><span translate="no" class="notranslate">DRS</span> is in beta, so every bug you find helps everyone who comes after you. You do not need to write code: report a bug, tell us a component, protocol or board you miss, or share a panel you built.</p>
+    <p style="color:var(--muted);max-width:740px;margin:0 0 22px">Beta → every bug helps. No code needed: bug · missing component / protocol / board · your panel.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/ErolMicset/ErolMicset.github.io/issues/new?template=bug_report.yml" target="_blank" rel="noopener">Report a bug</a>
       <a class="btn ghost" href="https://github.com/ErolMicset/ErolMicset.github.io/issues/new?template=feature_request.yml" target="_blank" rel="noopener">Suggest an idea</a>
@@ -1944,7 +1944,7 @@ dialog.zoom::backdrop{background:rgba(5,9,18,.9);backdrop-filter:blur(3px)}
   <div class="wrap contact">
     <p class="eyebrow">Contact</p>
     <h2>Talk to us</h2>
-    <p>Questions, problems, a protocol or a component you miss, a panel you want to show: write to us. Say which system you use and what the screen showed; a picture helps.</p>
+    <p>Question · problem · missing protocol or component · your panel → write: system + screen · a picture helps.</p>
     <p style="font-size:19px;font-weight:600;margin-bottom:22px"><a href="mailto:erol.micset@gmail.com?subject=DRS%20-%20Digital%20Rebel%20Studio">erol.micset@gmail.com</a></p>
     <div class="cta">
       <a class="btn ghost" href="https://micset.wixsite.com/micset" target="_blank" rel="noopener"><span translate="no" class="notranslate">Microset</span> projects</a>
